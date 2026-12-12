@@ -28,7 +28,7 @@ const eventConfig = {
    * true = pricing page shows the group discount section and the registration form asks for a group code.
    * Texts: workshops.pricing.groups and registration.form.groupCode in src/i18n/.
    */
-  groupDiscount: false,
+  groupDiscount: true,
   /** Used by the (currently unused) Save the date page */
   saveTheDate: {
     flyer: "/images/flyer.png",

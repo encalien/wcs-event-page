@@ -302,6 +302,20 @@ const en = {
           validity: "Valid for all registrations accepted after that.",
         },
       ],
+      groups: {
+        title: "Group discount",
+        intro: [
+          "Coming from abroad? We know a weekend in Ljubljana also means travel and accommodation costs on top of the pass, so groups travelling from abroad get a special group discount.",
+        ],
+        rules: [
+          "A group has 10 or more dancers (including the group leader) and is role balanced.",
+          "The group leader acts as a promoter inside their community, giving their personal group code to the dancers from the same area.",
+          "The group leader keeps the event director informed of the group members by emailing us the list to info{'@'}kinesisrei.si.",
+          "Every group member registers for Winter Westie Weekend themselves, and enters a group code in the form. A member can only use one code and belongs to one group.",
+          "Everyone pays the regular price when registering.",
+          "If at least 10 group members, including the leader, check in at the event, we refund the discount in cash on arrival: €10 for every group member and 50% of the pass price for the group leader.",
+        ],
+      },
     },
   },
   location: {
@@ -418,6 +432,9 @@ const en = {
       partnerEmail: "Partner's email",
       partnerEmailHelp:
         "Enter the email address your partner will use for their registration.",
+      groupCode: "Group code",
+      groupCodeHelp:
+        "If you are coming with a group, enter the code you got from your group leader. Otherwise leave this field blank.",
       comment: "Comment",
       newsletter:
         "I would like to receive occasional updates about future events organised by the organiser.",
@@ -513,6 +530,25 @@ const en = {
         {
           value:
             "Event program is non-binding. Should a teacher cancel for whatever reason, the event organizer reserves the right to find a replacement teacher or omit parts of the program. In case the program changes or parts of the program are not realized (e.g. a teacher is not participating because of illness or cancelled flights etc.), but the event still takes place, no refund will be offered. Event organizer may or may not find alternatives to the omitted program.",
+        },
+      ],
+    },
+    groupDiscount: {
+      title: "Group discount",
+      infoText: [
+        {
+          value:
+            "Groups travelling from abroad may be entitled to a group discount under the following conditions:",
+          list: [
+            "a group consists of 10 or more dancers (including the group leader) and is role balanced,",
+            "the group leader acts as a promoter inside their community, giving their personal group code to the dancers from the same area,",
+            "the group leader keeps the event organizer informed of the group members by emailing them the list of group members,",
+            "every group member registers for the event themselves and enters a group code in the registration form; a member can only use one code and belongs to one group.",
+          ],
+        },
+        {
+          value:
+            "The discount is not applied at the time of registration: all participants pay the regular price. If at least 10 group members, including the group leader, check in at the event, the discount is refunded in cash on arrival: €10 to every group member and 50% of the pass price to the group leader.",
         },
       ],
     },

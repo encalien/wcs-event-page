@@ -302,6 +302,20 @@ const si = {
           validity: "Velja za vse prijave, sprejete po tem.",
         },
       ],
+      groups: {
+        title: "Skupinski popust",
+        intro: [
+          "Prihajate iz tujine? Vemo, da vikend v Ljubljani poleg vikend paketa pomeni še stroške potovanja in nastanitve, zato imamo za skupine iz tujine poseben skupinski popust.",
+        ],
+        rules: [
+          "Skupino sestavlja 10 ali več plesalcev (vključno z vodjo skupine) in je uravnotežena po vlogah.",
+          "Vodja skupine je promotor v svoji skupnosti in svojo osebno kodo skupine deli plesalcem iz svojega okolja.",
+          "Vodja skupine sproti obvešča organizatorja o članih skupine, tako da nam seznam pošlje na info{'@'}kinesisrei.si.",
+          "Vsak član skupine se na Winter Westie Weekend prijavi sam in v prijavni obrazec vpiše kodo skupine. Član lahko uporabi le eno kodo in pripada le eni skupini.",
+          "Ob prijavi vsi plačajo redno ceno.",
+          "Če se na dogodku prijavi (check-in) vsaj 10 članov skupine, vključno z vodjo, vam popust vrnemo v gotovini ob prihodu: 10 € vsakemu članu skupine in 50 % cene vikend paketa vodji skupine.",
+        ],
+      },
     },
   },
   location: {
@@ -418,6 +432,9 @@ const si = {
       partnerEmail: "Email partnerja_ke",
       partnerEmailHelp:
         "Vpiši email, ki ga bo partner_ka uporabil_a pri svoji prijavi.",
+      groupCode: "Koda skupine",
+      groupCodeHelp:
+        "Če prihajaš s skupino, vpiši kodo, ki si jo dobil_a od vodje skupine. Sicer pusti polje prazno.",
       comment: "Komentar",
       newsletter:
         "Želim prejemati občasna obvestila o prihodnjih dogodkih organizatorja.",
@@ -513,6 +530,25 @@ const si = {
         {
           value:
             "Program dogodka je neobvezujoč. V primeru odpovedi učitelja iz kakršnegakoli razloga si organizator dogodka pridržuje pravico poiskati nadomestnega učitelja ali izpustiti del programa. V primeru, da se program spremeni ali deli programa niso izvedeni (npr. učitelj ne sodeluje zaradi bolezni ali odpovedanega leta ipd.), vendar se dogodek kljub temu izvede, vračilo denarja ne bo možno. Organizator dogodka lahko, ni pa primoran, poiskati alternative opuščenemu programu.",
+        },
+      ],
+    },
+    groupDiscount: {
+      title: "Skupinski popust",
+      infoText: [
+        {
+          value:
+            "Skupine iz tujine so lahko upravičene do skupinskega popusta pod naslednjimi pogoji:",
+          list: [
+            "skupino sestavlja 10 ali več plesalcev (vključno z vodjo skupine) in je uravnotežena po vlogah,",
+            "vodja skupine je promotor v svoji skupnosti in svojo osebno kodo skupine deli plesalcem iz svojega okolja,",
+            "vodja skupine sproti obvešča organizatorja o članih skupine, tako da mu po emailu pošilja seznam članov skupine,",
+            "vsak član skupine se na dogodek prijavi sam in v prijavni obrazec vpiše kodo skupine; član lahko uporabi le eno kodo in pripada le eni skupini.",
+          ],
+        },
+        {
+          value:
+            "Popust ob prijavi ni upoštevan: vsi udeleženci plačajo redno ceno. Če se na dogodku prijavi (check-in) vsaj 10 članov skupine, vključno z vodjo skupine, se popust vrne v gotovini ob prihodu: 10 € vsakemu članu skupine in 50 % cene vikend paketa vodji skupine.",
         },
       ],
     },
