@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { flushPromises, type VueWrapper } from "@vue/test-utils";
 import RegistrationPage from "@/components/pages/RegistrationPage.vue";
 import eventConfig from "@/event.config";
@@ -29,7 +29,14 @@ async function submit(wrapper: VueWrapper) {
 }
 
 describe("RegistrationPage", () => {
+  // The form tests need an open registration, whatever this event branch has set.
+  const configuredOpen = eventConfig.registrationOpen;
+  beforeEach(() => {
+    eventConfig.registrationOpen = true;
+  });
+
   afterEach(() => {
+    eventConfig.registrationOpen = configuredOpen;
     vi.unstubAllGlobals();
     vi.restoreAllMocks();
   });
@@ -204,16 +211,11 @@ describe("RegistrationPage", () => {
   });
 
   it("shows 'opens soon' instead of the form when registration is closed", async () => {
-    const original = eventConfig.registrationOpen;
-    eventConfig.registrationOpen = false;
-    try {
-      const { wrapper } = await mountWithApp(RegistrationPage);
-      expect(wrapper.find("form").exists()).toBe(false);
-      expect(wrapper.text()).toContain(
-        wrapper.vm.$t("registration.opensSoonText")
-      );
-    } finally {
-      eventConfig.registrationOpen = original;
-    }
+    eventConfig.registrationOpen = false; // restored in afterEach
+    const { wrapper } = await mountWithApp(RegistrationPage);
+    expect(wrapper.find("form").exists()).toBe(false);
+    expect(wrapper.text()).toContain(
+      wrapper.vm.$t("registration.opensSoonText")
+    );
   });
 });
