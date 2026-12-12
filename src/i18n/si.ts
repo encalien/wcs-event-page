@@ -1,8 +1,8 @@
 const si = {
   event: {
-    name: "Fall Focus WCS",
+    name: "Winter Westie Weekend",
     location: "Ljubljana",
-    date: "27. - 29. november 2026",
+    date: "12. - 14. februar 2027",
     welcomeText: "Pridruži se!",
     tba: "Več informacij kmalu.",
   },
@@ -11,7 +11,7 @@ const si = {
     email: "info{'@'}kinesisrei.si",
   },
   urls: {
-    facebook: "https://www.facebook.com/events/1021820947202921",
+    facebook: "https://www.facebook.com/events/1200143302695071",
     instagram: "#",
   },
   home: {
@@ -25,34 +25,34 @@ const si = {
       ],
       yt: [
         {
-          name: `Carlos Procópio & Rachel Schubert - 3rd place Strictly Open Finals - German Open 2026`,
-          src: "https://img.youtube.com/vi/u6obT8t-n8k/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=u6obT8t-n8k",
+          name: "Florian Hamm & Lotte Meier - 1st place Strictly Open Finals - Westie Spring Thing 2025",
+          src: "https://img.youtube.com/vi/Ct2622Pq5Hc/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=Ct2622Pq5Hc",
         },
         {
-          name: "AWCSO 2026 Strictly Open Final - Carlos Procopio & Rachel Schubert",
-          src: "https://img.youtube.com/vi/Pe98VnF4_JM/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=Pe98VnF4_JM",
+          name: "Attila Kobori & Lotte Meier - 1st place All-Stars Jack&Jill Finals - Westie Spring Thing 2025",
+          src: "https://img.youtube.com/vi/sV6InFbc1wQ/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=sV6InFbc1wQ",
         },
         {
-          name: "Wayne Powell & Aggie Powell - Invitational Jack&Jill - German Open 2023",
-          src: "https://img.youtube.com/vi/uI2jYOFBftE/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=uI2jYOFBftE",
+          name: "Florian Hamm & Stefanie Tschom - 1st place All-Stars Jack&Jill Finals - King Swing 2025",
+          src: "https://img.youtube.com/vi/3AfvTHgAeN8/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=3AfvTHgAeN8",
         },
         {
-          name: "Wayne & Aggie Powell - ProShow Lead&Follow - German Open 2024",
-          src: "https://img.youtube.com/vi/oKONugve1wQ/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=oKONugve1wQ",
+          name: "Noah Antebi & Judith Buschfeld - 3rd Place Sophisticated Jack&Jill - Westie Spring Thing 2024",
+          src: "https://img.youtube.com/vi/AQQAVQZiEz8/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=AQQAVQZiEz8",
         },
         {
-          name: "Carlos Procopio & Aymeline Felmy - 3rd Place | AllStar-Champion Jack & Jill Finals | AWCSO 2026",
-          src: "https://img.youtube.com/vi/CxCNY470l3g/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=CxCNY470l3g",
+          name: 'Laszlo Tarkanyi & Stefanie Tschom - 1st place Strictly Open - SwingVester 2019/20 "Bare Necessities"',
+          src: "https://img.youtube.com/vi/BSPYz-sq4uU/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=BSPYz-sq4uU",
         },
         {
-          name: "Daniel Pavlov & Rachel Schubert - 1st place All-Stars Jack&Jill Finals - SaunaSwing 2026",
-          src: "https://img.youtube.com/vi/hNjc7H1jxIM/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=hNjc7H1jxIM",
+          name: "László Tárkányi & Kalina Kwiatkowska - 2nd place All-Stars Jack&Jill Finals - SwingVester 2022/23",
+          src: "https://img.youtube.com/vi/ZhxxLmRlTYE/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=ZhxxLmRlTYE",
         },
       ],
     },
@@ -63,23 +63,28 @@ const si = {
       pageTitle: "Učitelji",
       teachers: [
         {
-          name: "Wayne & Aggi",
-          src: "/images/wayne_aggi.png",
+          name: "Florian & Lotte",
+          src: "/images/lotte_florian.jpg",
           description: [
-            "Wayne iz Oxforda v Veliki Britaniji in Agnieszka iz Poljske plešeta in poučujeta west coast swing že več kot 15 let. Na mednarodni WCS sceni sta dobro poznana kot učitelja, povezovalca dogodkov, sodnika, organizatorja in tekmovalca v najvišjih tekmovalnih kategorijah.",
-            "Aggi izhaja iz salse, jazz pa je trenirala v londonskem Pineapple Dance Studios. Ples poučuje že več kot 18 let in vodi plesno šolo Dance Fusion School of Dance v Gdynii na Poljskem. Wayne je nekdanji inštruktor telesne priprave, ki je svojo plesno pot začel z Modern Jivom, nekaj let pozneje pa odkril west coast swing.",
-            "Skupaj imata več kot 30 let učiteljskih izkušenj, svojo strast do west coast swinga pa sta delila s plesalci po Evropi, Veliki Britaniji, ZDA in Skandinaviji. Njuno sproščeno in profesionalno poučevanje združuje jasne razlage z veliko dobre energije in zabave.",
-            "Wayne in Aggi sta tudi organizatorja dogodkov Baltic Swing v Gdansku in Warsaw Halloween Swing, mednarodnih WCS dogodkov, ki privabljata več sto plesalcev z vsega sveta. Veselita se, da bosta svojo ljubezen do plesa delila tudi na Fall Focusu.",
+            "Lotte se je kot otrok najprej posvetila gimnastiki, pri štirinajstih pa je svoje gibanje usmerila v ples. Začela je s hip-hopom in partnerskimi plesi, kmalu pa je začela poučevati solo ure in z veseljem delila svojo strast do gibanja.",
+            "Ko je odkrila West Coast Swing, se ji je odprl svet ustvarjalnosti in povezovanja. Ples je zanjo postal način izražanja, igranja z ritmom in preoblikovanja glasbe v osebno zgodbo.",
+            "Na njen slog poučevanja močno vplivata psihologija in pedagogika, ki sta tudi njen poklicno ozadje. Pri urah si prizadeva ustvariti varen prostor, v katerem se udeleženci lahko razvijajo zavestno in zdravo. Lotte je iskreno hvaležna, da je del WCS skupnosti prav v tem času.",
+            "Florian se je z WCS prvič srečal leta 2018 v Gradcu. Takoj so ga pritegnili kreativnost, komunikacija in svoboda, ki jih ponuja ta ples. Pred tem je plesal več partnerskih plesov, a WCS mu je ponudil širši prostor za raziskovanje.",
+            "Tekmuje v WSDC All Star kategoriji, vodi tedenske ure v Berlinu in veliko potuje kot učitelj. Poleg plesnega znanja ima tudi močno glasbeno ozadje - na konservatoriju v Eisenstadtu je študiral violino in klavir. Trenutno opravlja več kot 630-urno mentorsko izobraževanje za učitelja joge in redno obiskuje baletne ure, da izpopolni svoje gibanje.",
+            "Florianov stil poučevanja je analitičen in strukturiran. Vedno poskuša povezati različne pristope znotraj WCS-a in ustvariti jasen, celovit učni proces. V njegovih urah lahko pričakujete veliko kreativnosti, komunikacije in tehnične natančnosti.",
           ],
         },
         {
-          name: "Carlos & Rachel",
-          src: "/images/carlos_rachel.png",
+          name: "László & Judith",
+          src: "/images/laszlo_judith.jpg",
           description: [
-            "Carlos in Rachel sta mednarodno aktivna All-Star west coast swing plesalca, ki ju povezuje strast do ustvarjalnosti, povezave in glasbenega izražanja.",
-            "Carlos iz Pariza je znan po dinamični kombinaciji muzikalnosti, tehnike in sproščenega družabnega plesa. Rachel iz Strasbourga pleše west coast swing že več kot 10 let in je razvila eleganten, muzikalen ter energičen plesni slog.",
-            "Skupaj vodita ustvarjalne, komunikativne in zanimive delavnice, na katerih plesalcem pomagata razvijati tako tehnično znanje kot sposobnost povezovanja s partnerjem in glasbo. Njuno poučevanje združuje natančnost, muzikalnost in pristno ljubezen do družabnega plesa.",
-            "Pri west coast swingu najbolj cenita svobodo, ki jo ples ponuja: možnost izražanja individualnosti, ustvarjanja pristne povezave in oblikovanja edinstvenih trenutkov na vsakem plesišču.",
+            "László Tárkányi je mednarodno poznan plesalec West Coast Swinga, inštruktor, trener, sodnik, organizator in navdušenec nad tem plesom.",
+            "Po začetku z družabnim plesom leta 2003 in uspehih v boogie-woogie sceni, je László leta 2008 odkril West Coast Swing. V njem je našel ples, ki ga je mogoče plesati na skoraj vse glasbene zvrsti, in kjer lahko slediš osnovnim pravilom ter ustvariš karkoli, kar domišljija dopušča.",
+            "Bil je del nagrajene ekipe Swingshot West Coast Swing. Kasneje je uspel tudi individualno, prebil se je v All-Star divizijo, kjer še vedno uspešno tekmuje. Leta 2016 je postal certificiran inštruktor in se še naprej izobražuje pri svetovno priznanih učiteljih.",
+            "László poučuje od leta 2013, vodi redne tečaje, delavnice, individualne ure in mentorstva. Povabili so ga, da poučuje v državah, kot so Avstrija, Nemčija, Italija in ZDA. Bazi ima v Kölnu, kjer širi lokalno skupnost in nudi različne učne priložnosti.",
+            "Judith je začela plesati West Coast Swing leta 2017 v Kölnu in kmalu začela poučevati. Kot organizatorka Westie Brunchov in dogodkov, kot so Cologne Summer Swing in Cologne Swing Weekend, je postala osrednja figura nemške skupnosti.",
+            "Judith so trenirali priznani profesionalci, kot so Robert Royston in Maria Elizarova. Uspešno tekmuje v evropskih kategorijah Strictly Swing in Jack & Jill ter pleše v Advanced diviziji.",
+            "Njuni tečaji so znani po zabavnem vzdušju, tehničnem poučevanju in navdušenju, s katerim prenašata svoje znanje na učence.",
           ],
         },
       ],
@@ -99,8 +104,8 @@ const si = {
         {
           date: {
             day: "Petek",
-            month: "November",
-            dayNumber: 27,
+            month: "Februar",
+            dayNumber: 12,
           },
           slots: [
             {
@@ -129,8 +134,8 @@ const si = {
         {
           date: {
             day: "Sobota",
-            month: "November",
-            dayNumber: 28,
+            month: "Februar",
+            dayNumber: 13,
           },
           slots: [
             {
@@ -213,8 +218,8 @@ const si = {
         {
           date: {
             day: "Nedelja",
-            month: "November",
-            dayNumber: 29,
+            month: "Februar",
+            dayNumber: 14,
           },
           slots: [
             {
@@ -265,7 +270,7 @@ const si = {
       pageTitle: "Cenik",
       description: [
         "Za ta dogodek bomo imeli tri cenovne razrede, ki temeljijo na številu in vrstnem redu POTRJENIH prijav.",
-        "Prva cena velja za prvih 5 parov. Srednja cena velja za naslednjih 5 parov. Zadnja cena velja za vse prijave sprejete po tem.",
+        "Prva cena velja za prvih 10 sprejetih prijav. Srednja cena velja za naslednjih 10 sprejetih prijav. Zadnja cena velja za vse prijave, sprejete po tem.",
         "Kotizacija mora biti v celoti poravnana v 7 dneh od potrditve prijave, da ostane cena in prijava veljavna. Če plačilo v določenem roku ne prispe, bo prijava preklicana in udeleženec se bo moral ponovno prijaviti po ceni, ki velja ob času nove prijave.",
       ],
       partyEntrance:
@@ -283,17 +288,17 @@ const si = {
       priceTiers: [
         {
           title: "Prva cena",
-          price: "70",
+          price: "80",
           validity: "Velja za prvih 10 sprejetih prijav.",
         },
         {
           title: "Srednja cena",
-          price: "80",
+          price: "100",
           validity: "Velja za naslednjih 10 sprejetih prijav.",
         },
         {
           title: "Zadnja cena",
-          price: "90",
+          price: "120",
           validity: "Velja za vse prijave, sprejete po tem.",
         },
       ],
@@ -343,7 +348,7 @@ const si = {
     pageTitle: "Prijava",
     opensSoonText: "Prijave se odprejo kmalu.",
     registrationInfoText:
-      "Izpolni spodnji obrazec za prijavo na Fall Focus WCS.<br>Prijave obdelujemo ročno; tvoje mesto ni potrjeno, dokler ne prejmeš emaila o sprejeti prijavi. <br><br> Pred prijavo prosim preberi <a href='https://fallfocuswcs.dance/si/terms-and-conditions'>Splošne pogoje</a>.",
+      "Izpolni spodnji obrazec za prijavo na Winter Westie Weekend.<br>Prijave obdelujemo ročno; tvoje mesto ni potrjeno, dokler ne prejmeš emaila o sprejeti prijavi. <br><br> Pred prijavo prosim preberi <a href='/si/terms-and-conditions'>Splošne pogoje</a>.",
     coupleInfo: {
       title: "Prijava v paru",
       intro: "Če se prijavljaš s partnerjem_ko, upoštevaj naslednje:",
@@ -484,9 +489,9 @@ const si = {
           value:
             "V primeru odpovedi s strani udeleženca, bomo ponudili vračilo kupnine v naslednjih stopnjah:",
           list: [
-            "Za zahtevke za odpoved, prejete pred 15. oktobrom 2026, bo kupnina v celoti povrnjena.",
-            "Za zahtevke za odpoved, prejete pred 1. novembrom 2026, bo kupnina delno povrnjena - 50% prejetega plačila.",
-            "Za zahtevke za odpoved, prejete 1. novembra 2026 ali kasneje, kupnina ne bo povrnjena.",
+            "Za zahtevke za odpoved, prejete 6 tednov ali več pred začetkom dogodka, bo kupnina v celoti povrnjena.",
+            "Za zahtevke za odpoved, prejete manj kot 6 tednov, a vsaj 4 tedne pred začetkom dogodka, bo kupnina delno povrnjena - 50% prejetega plačila.",
+            "Za zahtevke za odpoved, prejete manj kot 4 tedne pred začetkom dogodka, kupnina ne bo povrnjena.",
           ],
         },
         {

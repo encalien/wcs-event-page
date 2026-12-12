@@ -4,22 +4,22 @@
  */
 const eventConfig = {
   /** Shown in the browser tab and when the link is shared */
-  title: "Fall Focus WCS 2026",
+  title: "Winter Westie Weekend 2027",
   description: "West Coast Swing intensive workshop in Ljubljana",
   /** Public URL, used for og:url */
-  url: "https://fallfocuswcs.dance",
+  url: "https://winterwestieweekend.dance",
   /** Folder on the server: /var/www/<domain>/ (read by deploy_scripts/deploy.sh) */
-  domain: "fallfocuswcs.dance",
+  domain: "winterwestieweekend.dance",
   /** Share image (public/images/...), 1200x627 */
-  ogImage: "/images/fall_focus_2026_landscape.jpg",
+  ogImage: "/images/wws_2027_landscape.jpg",
   /** Home page hero */
-  heroImage: "/images/fall_focus_2026_landscape.jpg",
-  heroImageMobile: "/images/fall_focus_2026_ig.jpg",
+  heroImage: "/images/wws_2027_landscape.jpg",
+  heroImageMobile: "/images/wws_2027_landscape.jpg",
   /** Footer copyright year */
-  year: 2026,
+  year: 2027,
   /** Google Apps Script web app that receives registrations */
-  registrationScriptUrl:
-    "https://script.google.com/macros/s/AKfycbxILEBS12QPrQKg7CIZl-Rh-49tosmzDq8zKpj4FfTidj-el0UpJd7GnmKr8nVpXR69/exec",
+  // TODO: set to the Winter Westie Weekend Apps Script URL before opening registration
+  registrationScriptUrl: "",
   /** Used by the (currently unused) Save the date page */
   saveTheDate: {
     flyer: "/images/flyer.png",
