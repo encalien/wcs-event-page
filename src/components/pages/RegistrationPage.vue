@@ -18,6 +18,7 @@ export default {
   data() {
     return {
       registrationOpen: eventConfig.registrationOpen,
+      groupDiscount: eventConfig.groupDiscount,
 
       firstName: "",
       lastName: "",
@@ -27,6 +28,7 @@ export default {
       pairingMode: "solo" as PairingMode,
       wsdcId: "",
       partnerEmail: "",
+      groupCode: "",
       newsletter: false,
       acceptedTerms: false,
       comment: "",
@@ -123,6 +125,7 @@ export default {
         wsdcId: this.wsdcId.trim(),
         partnerEmail:
           this.pairingMode === "paired" ? this.partnerEmail.trim() : "",
+        groupCode: this.groupDiscount ? this.groupCode.trim() : "",
         newsletter: this.newsletter,
         acceptedTerms: this.acceptedTerms,
         comment: this.comment.trim(),
@@ -445,6 +448,25 @@ export default {
 
             <div class="form-text">
               {{ $t("registration.form.partnerEmailHelp") }}
+            </div>
+          </div>
+
+          <!-- Group code -->
+          <div v-if="groupDiscount" class="mb-4">
+            <label for="groupCode" class="form-label">
+              {{ $t("registration.form.groupCode") }}
+            </label>
+
+            <input
+              id="groupCode"
+              v-model="groupCode"
+              type="text"
+              class="form-control"
+              autocomplete="off"
+            />
+
+            <div class="form-text">
+              {{ $t("registration.form.groupCodeHelp") }}
             </div>
           </div>
 
