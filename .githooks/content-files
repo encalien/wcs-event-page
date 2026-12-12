@@ -3,5 +3,4 @@
 ^src/i18n/
 ^src/event\.config\.ts$
 ^src/assets/theme\.css$
-^src/assets/emails/
 ^public/
