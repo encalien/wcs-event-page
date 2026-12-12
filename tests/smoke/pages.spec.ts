@@ -58,7 +58,7 @@ test("page title and share tags come from event.config.ts", async ({
   expect(html).not.toContain("%EVENT_");
   await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
     "content",
-    eventConfig.ogImage
+    new URL(eventConfig.ogImage, eventConfig.url).href // Facebook needs an absolute URL
   );
 });
 
