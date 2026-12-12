@@ -24,6 +24,11 @@ const eventConfig = {
   registrationOpen: false,
   /** Price tier currently on sale, highlighted on the pricing page: 0 = first (Early Bird), 1, 2 */
   currentPriceTier: 0,
+  /**
+   * true = pricing page shows the group discount section and the registration form asks for a group code.
+   * Texts: workshops.pricing.groups and registration.form.groupCode in src/i18n/.
+   */
+  groupDiscount: false,
   /** Used by the (currently unused) Save the date page */
   saveTheDate: {
     flyer: "/images/flyer.png",

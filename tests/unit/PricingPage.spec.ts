@@ -5,9 +5,22 @@ import { mountWithApp } from "./setup";
 
 describe("PricingPage", () => {
   const configuredTier = eventConfig.currentPriceTier;
+  const configuredGroupDiscount = eventConfig.groupDiscount;
   afterEach(() => {
     eventConfig.currentPriceTier = configuredTier;
+    eventConfig.groupDiscount = configuredGroupDiscount;
   });
+
+  it.each([true, false])(
+    "shows the group discount section only when enabled (%s)",
+    async (enabled) => {
+      eventConfig.groupDiscount = enabled;
+      const { wrapper } = await mountWithApp(PricingPage);
+      expect(
+        wrapper.text().includes(wrapper.vm.$t("workshops.pricing.groups.title"))
+      ).toBe(enabled);
+    }
+  );
 
   it.each([0, 1, 2])(
     "highlights only price tier %i when it is on sale",
