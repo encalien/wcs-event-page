@@ -22,6 +22,8 @@ const eventConfig = {
     "https://script.google.com/macros/s/AKfycbxILEBS12QPrQKg7CIZl-Rh-49tosmzDq8zKpj4FfTidj-el0UpJd7GnmKr8nVpXR69/exec",
   /** false = registration page shows "Registration opens soon" instead of the form */
   registrationOpen: true,
+  /** Price tier currently on sale, highlighted on the pricing page: 0 = first (Early Bird), 1, 2 */
+  currentPriceTier: 2,
   /** Used by the (currently unused) Save the date page */
   saveTheDate: {
     flyer: "/images/flyer.png",
