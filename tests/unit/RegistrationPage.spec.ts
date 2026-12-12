@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { flushPromises, type VueWrapper } from "@vue/test-utils";
 import RegistrationPage from "@/components/pages/RegistrationPage.vue";
 import eventConfig from "@/event.config";
@@ -29,7 +29,14 @@ async function submit(wrapper: VueWrapper) {
 }
 
 describe("RegistrationPage", () => {
+  // The form tests need an open registration, whatever this event branch has set.
+  const configuredOpen = eventConfig.registrationOpen;
+  beforeEach(() => {
+    eventConfig.registrationOpen = true;
+  });
+
   afterEach(() => {
+    eventConfig.registrationOpen = configuredOpen;
     vi.unstubAllGlobals();
     vi.restoreAllMocks();
   });
@@ -97,8 +104,22 @@ describe("RegistrationPage", () => {
       newsletter: true,
       acceptedTerms: true,
       comment: "Hi!",
+      website: "",
     });
     expect(wrapper.find("form").exists()).toBe(false);
+  });
+
+  it("sends the honeypot field when a bot fills it in", async () => {
+    const fetchMock = mockFetch({ body: '{"ok":true}' });
+    const { wrapper } = await mountWithApp(RegistrationPage);
+    await fillValidForm(wrapper);
+    await wrapper.find("#website").setValue("http://spam.example");
+
+    await submit(wrapper);
+
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body).website).toBe(
+      "http://spam.example"
+    );
   });
 
   describe("registering with a partner", () => {
@@ -187,5 +208,14 @@ describe("RegistrationPage", () => {
     });
     await flushPromises();
     expect(wrapper.find("form").exists()).toBe(false);
+  });
+
+  it("shows 'opens soon' instead of the form when registration is closed", async () => {
+    eventConfig.registrationOpen = false; // restored in afterEach
+    const { wrapper } = await mountWithApp(RegistrationPage);
+    expect(wrapper.find("form").exists()).toBe(false);
+    expect(wrapper.text()).toContain(
+      wrapper.vm.$t("registration.opensSoonText")
+    );
   });
 });

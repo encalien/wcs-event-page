@@ -1,10 +1,12 @@
 <script lang="ts">
 import messages from "../../i18n/en";
+import eventConfig from "../../event.config";
 
 export default {
   data() {
     return {
       messages,
+      currentTier: eventConfig.currentPriceTier,
     };
   },
 };
@@ -39,8 +41,6 @@ export default {
               {{ $t("workshops.pricing.passInfo.title") }}
             </h3>
 
-            <div class="pricing-rule mb-3"></div>
-
             <div class="fw-semibold text-body-secondary mb-3">
               {{ $t("workshops.pricing.passInfo.includesText") }}
             </div>
@@ -72,12 +72,15 @@ export default {
       >
         <article
           class="card h-100 border rounded-4 overflow-hidden shadow-sm"
-          :class="i === 2 ? 'bg-body-tertiary' : 'bg-light'"
+          :class="i === currentTier ? 'bg-body-tertiary' : 'bg-light'"
+          :aria-current="i === currentTier ? 'true' : undefined"
         >
           <div
             class="card-header text-center fw-bold text-uppercase border-0 px-3 py-3"
             :class="
-              i === 2 ? 'bg-primary text-light' : 'bg-transparent text-primary'
+              i === currentTier
+                ? 'bg-primary text-light'
+                : 'bg-white text-primary'
             "
             style="letter-spacing: 0.12em"
           >
@@ -117,13 +120,6 @@ export default {
 </template>
 
 <style scoped>
-.pricing-rule {
-  width: 6rem;
-  height: 3px;
-  background-color: var(--bs-secondary);
-  border-radius: 999px;
-}
-
 .pricing-check {
   display: inline-flex;
   align-items: center;
