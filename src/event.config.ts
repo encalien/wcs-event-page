@@ -20,6 +20,8 @@ const eventConfig = {
   /** Google Apps Script web app that receives registrations */
   registrationScriptUrl:
     "https://script.google.com/macros/s/AKfycbxILEBS12QPrQKg7CIZl-Rh-49tosmzDq8zKpj4FfTidj-el0UpJd7GnmKr8nVpXR69/exec",
+  /** false = registration page shows "Registration opens soon" instead of the form */
+  registrationOpen: true,
   /** Used by the (currently unused) Save the date page */
   saveTheDate: {
     flyer: "/images/flyer.png",

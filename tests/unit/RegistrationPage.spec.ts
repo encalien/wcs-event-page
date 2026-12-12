@@ -188,4 +188,18 @@ describe("RegistrationPage", () => {
     await flushPromises();
     expect(wrapper.find("form").exists()).toBe(false);
   });
+
+  it("shows 'opens soon' instead of the form when registration is closed", async () => {
+    const original = eventConfig.registrationOpen;
+    eventConfig.registrationOpen = false;
+    try {
+      const { wrapper } = await mountWithApp(RegistrationPage);
+      expect(wrapper.find("form").exists()).toBe(false);
+      expect(wrapper.text()).toContain(
+        wrapper.vm.$t("registration.opensSoonText"),
+      );
+    } finally {
+      eventConfig.registrationOpen = original;
+    }
+  });
 });

@@ -12,10 +12,9 @@ Content files (the only files that may change on an event branch):
 
 | Path | What's in it |
 | --- | --- |
-| `src/event.config.ts` | Title, domain, images, year, registration script URL |
+| `src/event.config.ts` | Title, domain, images, year, registration script URL, registration open/closed |
 | `src/i18n/en.ts`, `src/i18n/si.ts` | All page text (English / Slovenian) |
 | `src/assets/theme.css` | Event colours |
-| `src/assets/emails/` | Email templates |
 | `public/` | Images and other static files |
 
 Everything else is shared code. Git hooks block committing or pushing shared-code

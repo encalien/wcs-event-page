@@ -17,6 +17,8 @@ const GOOGLE_SCRIPT_URL = eventConfig.registrationScriptUrl;
 export default {
   data() {
     return {
+      registrationOpen: eventConfig.registrationOpen,
+
       firstName: "",
       lastName: "",
       email: "",
@@ -163,13 +165,17 @@ export default {
         {{ $t("registration.pageTitle") }}
       </h1>
 
+      <p v-if="!registrationOpen" class="lead mb-0">
+        {{ $t("registration.opensSoonText") }}
+      </p>
       <p
+        v-else
         class="text-body-secondary mb-0"
         v-html="$t('registration.registrationInfoText')"
       ></p>
     </header>
 
-    <div class="row justify-content-center">
+    <div v-if="registrationOpen" class="row justify-content-center">
       <div class="col-12 col-lg-10">
         <!-- Registration status -->
         <section class="mb-5">
