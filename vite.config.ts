@@ -17,7 +17,10 @@ export default defineConfig({
           .replace(/%EVENT_DESCRIPTION%/g, eventConfig.description)
           .replace(/%EVENT_URL%/g, eventConfig.url)
           // Facebook needs an absolute og:image URL
-          .replace(/%EVENT_OG_IMAGE%/g, new URL(eventConfig.ogImage, eventConfig.url).href),
+          .replace(
+            /%EVENT_OG_IMAGE%/g,
+            new URL(eventConfig.ogImage, eventConfig.url).href
+          ),
     },
   ],
   resolve: {

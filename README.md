@@ -12,7 +12,7 @@ Content files (the only files that may change on an event branch):
 
 | Path | What's in it |
 | --- | --- |
-| `src/event.config.ts` | Title, domain, images, year, registration script URL, registration open/closed |
+| `src/event.config.ts` | Title, domain, images, year, registration script URL, registration open/closed, group discount on/off |
 | `src/i18n/en.ts`, `src/i18n/si.ts` | All page text (English / Slovenian) |
 | `src/assets/theme.css` | Event colours |
 | `public/` | Images and other static files |
@@ -53,6 +53,16 @@ git push
 `deploy.sh` builds the current event branch and uploads it to the server folder
 `/var/www/<domain>/`, using `domain` from `src/event.config.ts`. It asks before deploying.
 The `deploy_scripts/` folder is not in git: you need a local copy and SSH access to the server.
+
+## Group discount
+
+Set `groupDiscount: true` in `src/event.config.ts` to show a group section on the pricing
+page and an optional "Group code" field on the registration form (sent to the registration
+script as `groupCode`). Then add these texts to both `en.ts` and `si.ts`:
+
+- `workshops.pricing.groups`: `title`, `intro` (list of paragraphs), `rules` (list)
+- `registration.form.groupCode` and `registration.form.groupCodeHelp`
+- the group rules as a topic in `termsAndConditions` (the terms page shows every topic)
 
 ## Fixing shared code
 

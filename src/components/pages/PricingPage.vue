@@ -7,7 +7,15 @@ export default {
     return {
       messages,
       currentTier: eventConfig.currentPriceTier,
+      groupDiscount: eventConfig.groupDiscount,
     };
+  },
+
+  computed: {
+    /** Group texts exist only on events with a group discount, so they are looked up loosely. */
+    groupTexts(): { intro?: string[]; rules?: string[] } {
+      return (this.messages.workshops.pricing as any).groups ?? {};
+    },
   },
 };
 </script>
@@ -116,6 +124,31 @@ export default {
     <p class="mt-5 mb-0 fw-semibold text-primary">
       {{ $t("workshops.pricing.partyEntrance") }}
     </p>
+
+    <!-- Group discount -->
+    <section v-if="groupDiscount" class="mt-5">
+      <h2 class="h3 fw-bold mb-3">
+        {{ $t("workshops.pricing.groups.title") }}
+      </h2>
+
+      <p
+        v-for="(_, i) in groupTexts.intro ?? []"
+        :key="`intro-${i}`"
+        class="mb-3 lh-lg"
+      >
+        {{ $t(`workshops.pricing.groups.intro[${i}]`) }}
+      </p>
+
+      <ul class="mb-0 ps-4">
+        <li
+          v-for="(_, i) in groupTexts.rules ?? []"
+          :key="`rule-${i}`"
+          class="mb-2"
+        >
+          {{ $t(`workshops.pricing.groups.rules[${i}]`) }}
+        </li>
+      </ul>
+    </section>
   </section>
 </template>
 
