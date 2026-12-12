@@ -38,11 +38,19 @@ export default {
       </p>
 
       <router-link
+        v-if="eventConfig.registrationOpen"
         :to="`/${$store.state.lang}/registration`"
         class="btn btn-primary px-4 py-2 fw-semibold w-50"
       >
         {{ $t("registration.pageTitle") }}
       </router-link>
+      <span
+        v-else
+        class="btn btn-primary px-4 py-2 fw-semibold w-50 disabled"
+        aria-disabled="true"
+      >
+        {{ $t("registration.opensSoonText") }}
+      </span>
     </div>
   </section>
 
