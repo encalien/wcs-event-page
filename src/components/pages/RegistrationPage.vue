@@ -17,6 +17,8 @@ const GOOGLE_SCRIPT_URL = eventConfig.registrationScriptUrl;
 export default {
   data() {
     return {
+      registrationOpen: eventConfig.registrationOpen,
+
       firstName: "",
       lastName: "",
       email: "",
@@ -28,6 +30,8 @@ export default {
       newsletter: false,
       acceptedTerms: false,
       comment: "",
+      /** Honeypot: stays empty for people; Apps Script rejects submissions that fill it */
+      website: "",
 
       showWorkshopLevelInfo: false,
       submitting: false,
@@ -122,6 +126,7 @@ export default {
         newsletter: this.newsletter,
         acceptedTerms: this.acceptedTerms,
         comment: this.comment.trim(),
+        website: this.website,
       };
 
       try {
@@ -163,13 +168,17 @@ export default {
         {{ $t("registration.pageTitle") }}
       </h1>
 
+      <p v-if="!registrationOpen" class="lead mb-0">
+        {{ $t("registration.opensSoonText") }}
+      </p>
       <p
+        v-else
         class="text-body-secondary mb-0"
         v-html="$t('registration.registrationInfoText')"
       ></p>
     </header>
 
-    <div class="row justify-content-center">
+    <div v-if="registrationOpen" class="row justify-content-center">
       <div class="col-12 col-lg-10">
         <!-- Registration status -->
         <section class="mb-5">
@@ -220,6 +229,28 @@ export default {
 
         <!-- Form -->
         <form v-else novalidate @submit.prevent="submitRegistration">
+          <!-- Honeypot for spam bots: hidden from people and screen readers -->
+          <div
+            aria-hidden="true"
+            style="
+              position: absolute;
+              left: -10000px;
+              width: 1px;
+              height: 1px;
+              overflow: hidden;
+            "
+          >
+            <label for="website">Website</label>
+            <input
+              id="website"
+              v-model="website"
+              type="text"
+              name="website"
+              tabindex="-1"
+              autocomplete="off"
+            />
+          </div>
+
           <h2 class="h4 fw-bold mb-3">
             {{ $t("registration.form.personalInfo") }}
           </h2>

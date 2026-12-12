@@ -20,6 +20,8 @@ const eventConfig = {
   /** Google Apps Script web app that receives registrations */
   // TODO: set to the Winter Westie Weekend Apps Script URL before opening registration
   registrationScriptUrl: "",
+  /** false = registration page shows "Registration opens soon" instead of the form */
+  registrationOpen: false,
   /** Used by the (currently unused) Save the date page */
   saveTheDate: {
     flyer: "/images/flyer.png",
