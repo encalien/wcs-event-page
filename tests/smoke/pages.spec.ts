@@ -94,8 +94,13 @@ test("language switch keeps you on the same page", async ({ page }) => {
   await expect(page.locator("html")).toBeAttached();
 });
 
-test("registration form is usable", async ({ page }) => {
+test("registration page matches the open/closed setting", async ({ page }) => {
   await page.goto("/en/registration");
+  if (!eventConfig.registrationOpen) {
+    await expect(page.locator("form")).toHaveCount(0);
+    await expect(page.getByText("Registration opens soon.")).toBeVisible();
+    return;
+  }
   for (const id of ["#firstName", "#lastName", "#email", "#terms"]) {
     await expect(page.locator(id)).toBeEditable();
   }
