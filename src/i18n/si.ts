@@ -63,15 +63,15 @@ const si = {
       pageTitle: "Učitelji",
       teachers: [
         {
-          name: "Florian & Lotte",
+          name: "Flo & Lotte",
           src: "/images/lotte_florian.jpg",
           description: [
             "Lotte se je kot otrok najprej posvetila gimnastiki, pri štirinajstih pa je svoje gibanje usmerila v ples. Začela je s hip-hopom in partnerskimi plesi, kmalu pa je začela poučevati solo ure in z veseljem delila svojo strast do gibanja.",
             "Ko je odkrila West Coast Swing, se ji je odprl svet ustvarjalnosti in povezovanja. Ples je zanjo postal način izražanja, igranja z ritmom in preoblikovanja glasbe v osebno zgodbo.",
             "Na njen slog poučevanja močno vplivata psihologija in pedagogika, ki sta tudi njen poklicno ozadje. Pri urah si prizadeva ustvariti varen prostor, v katerem se udeleženci lahko razvijajo zavestno in zdravo. Lotte je iskreno hvaležna, da je del WCS skupnosti prav v tem času.",
-            "Florian se je z WCS prvič srečal leta 2018 v Gradcu. Takoj so ga pritegnili kreativnost, komunikacija in svoboda, ki jih ponuja ta ples. Pred tem je plesal več partnerskih plesov, a WCS mu je ponudil širši prostor za raziskovanje.",
+            "Flo se je z WCS prvič srečal leta 2018 v Gradcu. Takoj so ga pritegnili kreativnost, komunikacija in svoboda, ki jih ponuja ta ples. Pred tem je plesal več partnerskih plesov, a WCS mu je ponudil širši prostor za raziskovanje.",
             "Tekmuje v WSDC All Star kategoriji, vodi tedenske ure v Berlinu in veliko potuje kot učitelj. Poleg plesnega znanja ima tudi močno glasbeno ozadje - na konservatoriju v Eisenstadtu je študiral violino in klavir. Trenutno opravlja več kot 630-urno mentorsko izobraževanje za učitelja joge in redno obiskuje baletne ure, da izpopolni svoje gibanje.",
-            "Florianov stil poučevanja je analitičen in strukturiran. Vedno poskuša povezati različne pristope znotraj WCS-a in ustvariti jasen, celovit učni proces. V njegovih urah lahko pričakujete veliko kreativnosti, komunikacije in tehnične natančnosti.",
+            "Flojev stil poučevanja je analitičen in strukturiran. Vedno poskuša povezati različne pristope znotraj WCS-a in ustvariti jasen, celovit učni proces. V njegovih urah lahko pričakujete veliko kreativnosti, komunikacije in tehnične natančnosti.",
           ],
         },
         {
@@ -333,7 +333,7 @@ const si = {
       list: [
         {
           name: "RailwayRooms Hostel",
-          distance: "5 min hoje",
+          distance: "3 min hoje",
           url: "https://www.booking.com/hotel/si/railwayrooms22.en-gb.html",
         },
         {

@@ -63,15 +63,15 @@ const en = {
       pageTitle: "Teachers",
       teachers: [
         {
-          name: "Florian & Lotte",
+          name: "Flo & Lotte",
           src: "/images/lotte_florian.jpg",
           description: [
             "Lotte's movement journey began with gymnastics as a child and found a new direction in dance at the age of 14. Starting out with hip-hop and partner dancing, she soon began teaching solo classes and sharing her love for movement with others.",
             "When Lotte discovered West Coast Swing, it opened up a world of endless possibilities for creativity and connection. The dance became her way to express emotions, to play with rhythm, and to transform music into something deeply personal.",
             "Her approach to teaching is shaped by her background in psychology and pedagogy. She aims to create a space where people can grow in a healthy way, and move with awareness of their bodies. Lotte feels deeply grateful to be part of the WCS Community in this era and moment.",
-            "Florian began his West Coast Swing journey in 2018 in Graz, Austria, where he got hooked on the creative & communicative aspect of the dance. Having danced multiple partner dances before, he decided to pursue the freedom and creativity WCS offers.",
-            "Florian competes in the WSDC All Star Division, organizes weekly classes in Berlin and travels internationally to teach. In addition to his partner dance experience, he studied violin and piano at the conservatory in Eisenstadt, is currently undertaking a 630+ hour yoga teacher training mentorship, and regularly attends ballet classes to refine his movement.",
-            "Florian's teaching style can be described as analytical and structured. He always tries to find the link between different WCS methodologies to create a coherent learning experience. In his classes you can expect a focus on creativity, communication skills and technique.",
+            "Flo began his West Coast Swing journey in 2018 in Graz, Austria, where he got hooked on the creative & communicative aspect of the dance. Having danced multiple partner dances before, he decided to pursue the freedom and creativity WCS offers.",
+            "Flo competes in the WSDC All Star Division, organizes weekly classes in Berlin and travels internationally to teach. In addition to his partner dance experience, he studied violin and piano at the conservatory in Eisenstadt, is currently undertaking a 630+ hour yoga teacher training mentorship, and regularly attends ballet classes to refine his movement.",
+            "Flo's teaching style can be described as analytical and structured. He always tries to find the link between different WCS methodologies to create a coherent learning experience. In his classes you can expect a focus on creativity, communication skills and technique.",
           ],
         },
         {
@@ -333,7 +333,7 @@ const en = {
       list: [
         {
           name: "RailwayRooms Hostel",
-          distance: "5 min walk",
+          distance: "3 min walk",
           url: "https://www.booking.com/hotel/si/railwayrooms22.en-gb.html",
         },
         {
