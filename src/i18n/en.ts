@@ -483,7 +483,7 @@ const en = {
       infoText: [
         {
           value:
-            "All registrations are considered pending until a payment is received. Payment is due in 7 days, after we receive the payment, the ticket is considered confirmed. Should a participant fail to pay for their ticket in due time, the event organizer reserves the right to cancel their ticket. In such a case, the participant who still wants to participate in the event must register again at the price valid at the time of their new registration.",
+            "All registrations are considered pending until a payment is received. Payment is due in 7 days, after we receive the payment, the ticket is considered confirmed. Should a participant fail to pay for their ticket in due time, the event organizer reserves the right to cancel their ticket. In such a case, the participant who still wants to participate in the event must register again at the price valid at the time of their new registration. If a payment arrives after the deadline and the registration is not cancelled, the price valid on the day of payment applies.",
         },
         {
           value:

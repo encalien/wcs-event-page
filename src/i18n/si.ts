@@ -483,7 +483,7 @@ const si = {
       infoText: [
         {
           value:
-            "Vse registracije veljajo za čakajoče, dokler organizator dogodka ne prejme plačila. Plačilo je potrebno poravnati v roku 7 dni, po prejemu plačila se registracija šteje za potrjeno. Če udeleženec plačila ne poravna v danem roku, si organizator dogodka pridržuje pravico preklicati registracijo. V takem primeru se mora udeleženec, ki vseeno želi sodelovati na dogodku, prijaviti ponovno in sicer po ceni, ki velja v času njegove nove prijave.",
+            "Vse registracije veljajo za čakajoče, dokler organizator dogodka ne prejme plačila. Plačilo je potrebno poravnati v roku 7 dni, po prejemu plačila se registracija šteje za potrjeno. Če udeleženec plačila ne poravna v danem roku, si organizator dogodka pridržuje pravico preklicati registracijo. V takem primeru se mora udeleženec, ki vseeno želi sodelovati na dogodku, prijaviti ponovno in sicer po ceni, ki velja v času njegove nove prijave. Če plačilo prispe po roku in registracija ni preklicana, velja cena, ki je veljavna na dan plačila.",
         },
         {
           value:
