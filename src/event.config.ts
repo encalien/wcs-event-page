@@ -18,8 +18,8 @@ const eventConfig = {
   /** Footer copyright year */
   year: 2027,
   /** Google Apps Script web app that receives registrations */
-  // TODO: set to the Winter Westie Weekend Apps Script URL before opening registration
-  registrationScriptUrl: "",
+  registrationScriptUrl:
+    "https://script.google.com/macros/s/AKfycbzjphIXmZdYkJoR4jTaLhaRSidNmFBYIlN05thpjTMd9xqsIXEuz_FAUn2pK7AHJa4J6w/exec",
   /** false = registration page shows "Registration opens soon" instead of the form */
   registrationOpen: false,
   /** Price tier currently on sale, highlighted on the pricing page: 0 = first (Early Bird), 1, 2 */
