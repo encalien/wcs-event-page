@@ -30,6 +30,8 @@ export default {
       newsletter: false,
       acceptedTerms: false,
       comment: "",
+      /** Honeypot: stays empty for people; Apps Script rejects submissions that fill it */
+      website: "",
 
       showWorkshopLevelInfo: false,
       submitting: false,
@@ -124,6 +126,7 @@ export default {
         newsletter: this.newsletter,
         acceptedTerms: this.acceptedTerms,
         comment: this.comment.trim(),
+        website: this.website,
       };
 
       try {
@@ -226,6 +229,28 @@ export default {
 
         <!-- Form -->
         <form v-else novalidate @submit.prevent="submitRegistration">
+          <!-- Honeypot for spam bots: hidden from people and screen readers -->
+          <div
+            aria-hidden="true"
+            style="
+              position: absolute;
+              left: -10000px;
+              width: 1px;
+              height: 1px;
+              overflow: hidden;
+            "
+          >
+            <label for="website">Website</label>
+            <input
+              id="website"
+              v-model="website"
+              type="text"
+              name="website"
+              tabindex="-1"
+              autocomplete="off"
+            />
+          </div>
+
           <h2 class="h4 fw-bold mb-3">
             {{ $t("registration.form.personalInfo") }}
           </h2>

@@ -97,8 +97,22 @@ describe("RegistrationPage", () => {
       newsletter: true,
       acceptedTerms: true,
       comment: "Hi!",
+      website: "",
     });
     expect(wrapper.find("form").exists()).toBe(false);
+  });
+
+  it("sends the honeypot field when a bot fills it in", async () => {
+    const fetchMock = mockFetch({ body: '{"ok":true}' });
+    const { wrapper } = await mountWithApp(RegistrationPage);
+    await fillValidForm(wrapper);
+    await wrapper.find("#website").setValue("http://spam.example");
+
+    await submit(wrapper);
+
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body).website).toBe(
+      "http://spam.example"
+    );
   });
 
   describe("registering with a partner", () => {
@@ -196,7 +210,7 @@ describe("RegistrationPage", () => {
       const { wrapper } = await mountWithApp(RegistrationPage);
       expect(wrapper.find("form").exists()).toBe(false);
       expect(wrapper.text()).toContain(
-        wrapper.vm.$t("registration.opensSoonText"),
+        wrapper.vm.$t("registration.opensSoonText")
       );
     } finally {
       eventConfig.registrationOpen = original;
