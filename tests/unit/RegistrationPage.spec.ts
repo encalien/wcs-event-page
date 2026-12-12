@@ -31,12 +31,14 @@ async function submit(wrapper: VueWrapper) {
 describe("RegistrationPage", () => {
   // The form tests need an open registration, whatever this event branch has set.
   const configuredOpen = eventConfig.registrationOpen;
+  const configuredGroupDiscount = eventConfig.groupDiscount;
   beforeEach(() => {
     eventConfig.registrationOpen = true;
   });
 
   afterEach(() => {
     eventConfig.registrationOpen = configuredOpen;
+    eventConfig.groupDiscount = configuredGroupDiscount;
     vi.unstubAllGlobals();
     vi.restoreAllMocks();
   });
@@ -101,6 +103,7 @@ describe("RegistrationPage", () => {
       role: "Follower",
       wsdcId: "12345",
       partnerEmail: "",
+      groupCode: "",
       newsletter: true,
       acceptedTerms: true,
       comment: "Hi!",
@@ -162,6 +165,38 @@ describe("RegistrationPage", () => {
 
       const body = JSON.parse(fetchMock.mock.calls[0][1].body);
       expect(body.partnerEmail).toBe("");
+    });
+  });
+
+  describe("group code", () => {
+    it("is not asked for when the event has no group discount", async () => {
+      eventConfig.groupDiscount = false; // restored in afterEach
+      const { wrapper } = await mountWithApp(RegistrationPage);
+      expect(wrapper.find("#groupCode").exists()).toBe(false);
+    });
+
+    it("is optional and sent trimmed when the event has a group discount", async () => {
+      eventConfig.groupDiscount = true; // restored in afterEach
+      const fetchMock = mockFetch({ body: '{"ok":true}' });
+      const { wrapper } = await mountWithApp(RegistrationPage);
+      await fillValidForm(wrapper);
+      await wrapper.find("#groupCode").setValue(" ZAGREB27 ");
+
+      await submit(wrapper);
+
+      const body = JSON.parse(fetchMock.mock.calls[0][1].body);
+      expect(body.groupCode).toBe("ZAGREB27");
+    });
+
+    it("can be left empty", async () => {
+      eventConfig.groupDiscount = true; // restored in afterEach
+      const fetchMock = mockFetch({ body: '{"ok":true}' });
+      const { wrapper } = await mountWithApp(RegistrationPage);
+      await fillValidForm(wrapper);
+
+      await submit(wrapper);
+
+      expect(JSON.parse(fetchMock.mock.calls[0][1].body).groupCode).toBe("");
     });
   });
 
