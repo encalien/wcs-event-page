@@ -22,6 +22,8 @@ const eventConfig = {
   registrationScriptUrl: "",
   /** false = registration page shows "Registration opens soon" instead of the form */
   registrationOpen: false,
+  /** Price tier currently on sale, highlighted on the pricing page: 0 = first (Early Bird), 1, 2 */
+  currentPriceTier: 0,
   /** Used by the (currently unused) Save the date page */
   saveTheDate: {
     flyer: "/images/flyer.png",
