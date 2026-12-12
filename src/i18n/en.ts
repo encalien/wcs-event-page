@@ -1,8 +1,8 @@
 const en = {
   event: {
-    name: "Fall Focus WCS",
+    name: "Winter Westie Weekend",
     location: "Ljubljana",
-    date: "27 - 29 November 2026",
+    date: "12 - 14 February 2027",
     welcomeText: "Join the fun!",
     tba: "To be announced.",
   },
@@ -11,7 +11,7 @@ const en = {
     email: "info{'@'}kinesisrei.si",
   },
   urls: {
-    facebook: "https://www.facebook.com/events/1021820947202921",
+    facebook: "https://www.facebook.com/events/1200143302695071",
     instagram: "#",
   },
   home: {
@@ -25,34 +25,34 @@ const en = {
       ],
       yt: [
         {
-          name: `Carlos Procópio & Rachel Schubert - 3rd place Strictly Open Finals - German Open 2026`,
-          src: "https://img.youtube.com/vi/u6obT8t-n8k/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=u6obT8t-n8k",
+          name: "Florian Hamm & Lotte Meier - 1st place Strictly Open Finals - Westie Spring Thing 2025",
+          src: "https://img.youtube.com/vi/Ct2622Pq5Hc/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=Ct2622Pq5Hc",
         },
         {
-          name: "AWCSO 2026 Strictly Open Final - Carlos Procopio & Rachel Schubert",
-          src: "https://img.youtube.com/vi/Pe98VnF4_JM/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=Pe98VnF4_JM",
+          name: "Attila Kobori & Lotte Meier - 1st place All-Stars Jack&Jill Finals - Westie Spring Thing 2025",
+          src: "https://img.youtube.com/vi/sV6InFbc1wQ/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=sV6InFbc1wQ",
         },
         {
-          name: "Wayne Powell & Aggie Powell - Invitational Jack&Jill - German Open 2023",
-          src: "https://img.youtube.com/vi/uI2jYOFBftE/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=uI2jYOFBftE",
+          name: "Florian Hamm & Stefanie Tschom - 1st place All-Stars Jack&Jill Finals - King Swing 2025",
+          src: "https://img.youtube.com/vi/3AfvTHgAeN8/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=3AfvTHgAeN8",
         },
         {
-          name: "Wayne & Aggie Powell - ProShow Lead&Follow - German Open 2024",
-          src: "https://img.youtube.com/vi/oKONugve1wQ/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=oKONugve1wQ",
+          name: "Noah Antebi & Judith Buschfeld - 3rd Place Sophisticated Jack&Jill - Westie Spring Thing 2024",
+          src: "https://img.youtube.com/vi/AQQAVQZiEz8/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=AQQAVQZiEz8",
         },
         {
-          name: "Carlos Procopio & Aymeline Felmy - 3rd Place | AllStar-Champion Jack & Jill Finals | AWCSO 2026",
-          src: "https://img.youtube.com/vi/CxCNY470l3g/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=CxCNY470l3g",
+          name: 'Laszlo Tarkanyi & Stefanie Tschom - 1st place Strictly Open - SwingVester 2019/20 "Bare Necessities"',
+          src: "https://img.youtube.com/vi/BSPYz-sq4uU/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=BSPYz-sq4uU",
         },
         {
-          name: "Daniel Pavlov & Rachel Schubert - 1st place All-Stars Jack&Jill Finals - SaunaSwing 2026",
-          src: "https://img.youtube.com/vi/hNjc7H1jxIM/sddefault.jpg",
-          href: "https://www.youtube.com/watch?v=hNjc7H1jxIM",
+          name: "László Tárkányi & Kalina Kwiatkowska - 2nd place All-Stars Jack&Jill Finals - SwingVester 2022/23",
+          src: "https://img.youtube.com/vi/ZhxxLmRlTYE/sddefault.jpg",
+          href: "https://www.youtube.com/watch?v=ZhxxLmRlTYE",
         },
       ],
     },
@@ -63,23 +63,28 @@ const en = {
       pageTitle: "Teachers",
       teachers: [
         {
-          name: "Wayne & Aggi",
-          src: "/images/wayne_aggi.png",
+          name: "Flo & Lotte",
+          src: "/images/lotte_florian.jpg",
           description: [
-            "Wayne, from Oxford in the UK, and Agnieszka from Poland have been dancing and teaching West Coast Swing for over 15 years. They are familiar faces on the international scene as teachers, MCs, judges, event directors, and competitors in the highest divisions of WCS.",
-            "Aggi has a background in Salsa and trained in Jazz at London's Pineapple Dance Studios. She has taught dance for over 18 years and is the owner of Dance Fusion School of Dance in Gdynia, Poland. Wayne is a former Physical Training Instructor who started dancing Modern Jive before discovering West Coast Swing a few years later.",
-            "Together, they bring over 30 years of teaching experience and have shared their passion for West Coast Swing across Europe, the UK, the USA, and Scandinavia. Their relaxed and professional teaching style combines clear instruction with plenty of fun.",
-            "Wayne and Aggi are also the organisers of Baltic Swing in Gdansk and Warsaw Halloween Swing, international West Coast Swing events attracting hundreds of dancers from around the world. They look forward to sharing their love of the dance at Fall Focus.",
+            "Lotte's movement journey began with gymnastics as a child and found a new direction in dance at the age of 14. Starting out with hip-hop and partner dancing, she soon began teaching solo classes and sharing her love for movement with others.",
+            "When Lotte discovered West Coast Swing, it opened up a world of endless possibilities for creativity and connection. The dance became her way to express emotions, to play with rhythm, and to transform music into something deeply personal.",
+            "Her approach to teaching is shaped by her background in psychology and pedagogy. She aims to create a space where people can grow in a healthy way, and move with awareness of their bodies. Lotte feels deeply grateful to be part of the WCS Community in this era and moment.",
+            "Flo began his West Coast Swing journey in 2018 in Graz, Austria, where he got hooked on the creative & communicative aspect of the dance. Having danced multiple partner dances before, he decided to pursue the freedom and creativity WCS offers.",
+            "Flo competes in the WSDC All Star Division, organizes weekly classes in Berlin and travels internationally to teach. In addition to his partner dance experience, he studied violin and piano at the conservatory in Eisenstadt, is currently undertaking a 630+ hour yoga teacher training mentorship, and regularly attends ballet classes to refine his movement.",
+            "Flo's teaching style can be described as analytical and structured. He always tries to find the link between different WCS methodologies to create a coherent learning experience. In his classes you can expect a focus on creativity, communication skills and technique.",
           ],
         },
         {
-          name: "Carlos & Rachel",
-          src: "/images/carlos_rachel.png",
+          name: "László & Judith",
+          src: "/images/laszlo_judith.jpg",
           description: [
-            "Carlos and Rachel are internationally active All-Star West Coast Swing dancers who share a passion for creativity, connection, and musical expression.",
-            "Carlos, from Paris, is known for his dynamic blend of musicality, technique, and social-dance fun. Rachel, from Strasbourg, has been dancing West Coast Swing for over 10 years and has developed a style that is elegant, musical, and full of energy.",
-            "Together, they offer creative, communicative, and engaging workshops that help dancers develop both their technical skills and their ability to connect with their partners and the music. Their teaching combines precision, musicality, and a genuine love for social dancing.",
-            "What they value most about West Coast Swing is the freedom it offers: the opportunity to express individuality, build authentic connection, and create unique moments on every dance floor.",
+            "László Tárkányi is an international West Coast Swing dancer, instructor, coach, judge, event director, and dance enthusiast.",
+            "Starting with ballroom in 2003 and succeeding in boogie-woogie competitions, László discovered West Coast Swing in 2008. In WCS, he found a dance that works with almost all music genres, offering endless creativity. For him, it's like real life—you follow simple rules and can create anything beyond imagination.",
+            "He was a founding member of the award-winning Swingshot WCS Formation team. After a successful team career, he excelled individually, reaching the All-Star division. In 2016, he became a certified instructor and continues to learn from top names like Robert Royston, Brandi Guild, and others.",
+            "László loves teaching WCS. Since 2013, he has taught weekly classes, workshops, private lessons, and coaching sessions. He has been invited to teach in countries like Austria, Germany, Italy, and the U.S. He is based in Cologne, where he grows the local community.",
+            "Judith began dancing West Coast Swing in 2017 in Cologne. She quickly became a local inspiration and started teaching. As the organizer of Westie Brunches, Cologne Summer Swing, Carnival Swing Cologne, and Cologne Swing Weekend, she is a key figure in the German community.",
+            "Judith has been coached by top professionals like Robert Royston, Karin Kakun, Semion Ovsiannikov, Maria Elizarova, and Paul Warden. She successfully competes in the European circuit in Strictly Swing and Jack & Jill, and dances in the Advanced division.",
+            "László and Judith's classes are known for their fun, welcoming atmosphere, detailed technical instruction, and enthusiasm in sharing their WCS knowledge.",
           ],
         },
       ],
@@ -99,8 +104,8 @@ const en = {
         {
           date: {
             day: "Friday",
-            month: "November",
-            dayNumber: 27,
+            month: "February",
+            dayNumber: 12,
           },
           slots: [
             {
@@ -129,8 +134,8 @@ const en = {
         {
           date: {
             day: "Saturday",
-            month: "November",
-            dayNumber: 28,
+            month: "February",
+            dayNumber: 13,
           },
           slots: [
             {
@@ -213,8 +218,8 @@ const en = {
         {
           date: {
             day: "Sunday",
-            month: "November",
-            dayNumber: 29,
+            month: "February",
+            dayNumber: 14,
           },
           slots: [
             {
@@ -265,7 +270,7 @@ const en = {
       pageTitle: "Pricing",
       description: [
         "For this event we will have 3 price tiers based on the number and order of ACCEPTED registrations.",
-        "Early bird price is valid for first 5 couples. Normal bird price is valid for the next 5 couples. Late bird price is valid for all registrations accepted after that.",
+        "Early bird price is valid for the first 10 accepted registrations. Normal bird price is valid for the next 10 accepted registrations. Late bird price is valid for all registrations accepted after that.",
         "Registration fee must be fully paid within 7 days of registration acceptance for the price and the registration to stay valid. If the payment is not received in due time, the registration will be cancelled and the participant will have to register again at the price valid at the time of their new registration.",
       ],
       partyEntrance:
@@ -283,17 +288,17 @@ const en = {
       priceTiers: [
         {
           title: "Early Bird",
-          price: "70",
+          price: "80",
           validity: "Valid for first 10 accepted registrations.",
         },
         {
           title: "Normal Bird",
-          price: "80",
+          price: "100",
           validity: "Valid for next 10 accepted registrations.",
         },
         {
           title: "Late Bird",
-          price: "90",
+          price: "120",
           validity: "Valid for all registrations accepted after that.",
         },
       ],
@@ -328,7 +333,7 @@ const en = {
       list: [
         {
           name: "RailwayRooms Hostel",
-          distance: "5 min walk",
+          distance: "3 min walk",
           url: "https://www.booking.com/hotel/si/railwayrooms22.en-gb.html",
         },
         {
@@ -343,7 +348,7 @@ const en = {
     pageTitle: "Registration",
     opensSoonText: "Registration opens soon.",
     registrationInfoText:
-      "Fill in the form below to register for Fall Focus WCS.<br>Registrations are reviewed manually; your place is not confirmed until you receive an acceptance email. <br><br> Please read the following <a href='https://fallfocuswcs.dance/en/terms-and-conditions'>Terms and Conditions</a> before registering.",
+      "Fill in the form below to register for Winter Westie Weekend.<br>Registrations are reviewed manually; your place is not confirmed until you receive an acceptance email. <br><br> Please read the following <a href='/en/terms-and-conditions'>Terms and Conditions</a> before registering.",
     coupleInfo: {
       title: "Signing up as a couple",
       intro: "If you are signing up with a partner, please keep in mind:",
@@ -478,15 +483,15 @@ const en = {
       infoText: [
         {
           value:
-            "All registrations are considered pending until a payment is received. Payment is due in 7 days, after we receive the payment, the ticket is considered confirmed. Should a participant fail to pay for their ticket in due time, the event organizer reserves the right to cancel their ticket. In such a case, the participant who still wants to participate in the event must register again at the price valid at the time of their new registration.",
+            "All registrations are considered pending until a payment is received. Payment is due in 7 days, after we receive the payment, the ticket is considered confirmed. Should a participant fail to pay for their ticket in due time, the event organizer reserves the right to cancel their ticket. In such a case, the participant who still wants to participate in the event must register again at the price valid at the time of their new registration. If a payment arrives after the deadline and the registration is not cancelled, the price valid on the day of payment applies.",
         },
         {
           value:
             "In case of cancellation by the participant, we shall offer a payment refund in the following tiers:",
           list: [
-            "For cancellation requests received up to and including 15 October 2026, the received payment will be refunded fully.",
-            "For cancellation requests received between 15 October 2026 up to and 1 November 2026, the received payment will be refunded partially - 50% of received payment.",
-            "For cancellation requests received on 1 November 2026 or later, the received payment will not be refunded.",
+            "For cancellation requests received 6 weeks or more before the start of the event, the received payment will be refunded fully.",
+            "For cancellation requests received less than 6 weeks but at least 4 weeks before the start of the event, the received payment will be refunded partially - 50% of received payment.",
+            "For cancellation requests received less than 4 weeks before the start of the event, the received payment will not be refunded.",
           ],
         },
         {

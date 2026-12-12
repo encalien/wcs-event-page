@@ -1,41 +1,41 @@
 /* Event colour palette. CONTENT: each events/* branch keeps its own copy. */
 :root {
-  /* Fall Focus palette */
-  --bs-primary: #9f4d1d;
-  --bs-primary-rgb: 159, 77, 29;
+  /* Winter Westie Weekend palette: navy #0C203B, blue #4C90CF, ice #D4F6FF */
+  --bs-primary: #0c203b;
+  --bs-primary-rgb: 12, 32, 59;
 
-  --bs-secondary: #e86b22;
-  --bs-secondary-rgb: 232, 107, 34;
+  --bs-secondary: #4c90cf;
+  --bs-secondary-rgb: 76, 144, 207;
 
   /* IMPORTANT: these now represent exactly the same color */
-  --bs-light: #f2ede3;
-  --bs-light-rgb: 242, 237, 227;
+  --bs-light: #d4f6ff;
+  --bs-light-rgb: 212, 246, 255;
 
-  --bs-warning: #d4a453;
-  --bs-warning-rgb: 212, 164, 83;
+  --bs-warning: #a9d4f0;
+  --bs-warning-rgb: 169, 212, 240;
 
-  --bs-body-bg: #efe6d6;
-  --bs-body-bg-rgb: 239, 230, 214;
+  --bs-body-bg: #d4f6ff;
+  --bs-body-bg-rgb: 212, 246, 255;
 
-  --bs-body-color: #3f2617;
-  --bs-body-color-rgb: 63, 38, 23;
+  --bs-body-color: #0c203b;
+  --bs-body-color-rgb: 12, 32, 59;
 
-  --bs-secondary-color: rgba(63, 38, 23, 0.68);
+  --bs-secondary-color: rgba(12, 32, 59, 0.68);
 
-  --bs-tertiary-bg: #fdeccf;
-  --bs-tertiary-bg-rgb: 253, 236, 207;
+  --bs-tertiary-bg: #ecfbff;
+  --bs-tertiary-bg-rgb: 236, 251, 255;
 
-  --bs-secondary-bg: #f6ddb2;
-  --bs-secondary-bg-rgb: 246, 221, 178;
+  --bs-secondary-bg: #b8e6f7;
+  --bs-secondary-bg-rgb: 184, 230, 247;
 
-  --bs-border-color: rgba(159, 77, 29, 0.35);
-  --bs-border-color-translucent: rgba(159, 77, 29, 0.25);
+  --bs-border-color: rgba(12, 32, 59, 0.3);
+  --bs-border-color-translucent: rgba(12, 32, 59, 0.2);
 
-  --bs-card-border-color: rgba(159, 77, 29, 0.32);
-  --bs-card-bg: #fdeccf;
+  --bs-card-border-color: rgba(12, 32, 59, 0.25);
+  --bs-card-bg: #ecfbff;
 
-  --bs-link-color: #9f4d1d;
-  --bs-link-hover-color: #e86b22;
+  --bs-link-color: #2a6aa6;
+  --bs-link-hover-color: #0c203b;
 
   --bs-body-font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI",
     Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans",
