@@ -33,6 +33,7 @@ describe("Save the date", () => {
     async (facebook, shown) => {
       en.urls.facebook = facebook; // restored in afterEach
       eventConfig.saveTheDate.flyer = true;
+      eventConfig.saveTheDate.enabled = false; // the menu is only on the full site
 
       const site = await mountWithApp(App, "/en/");
       expect(site.wrapper.find('nav a[aria-label="Facebook"]').exists()).toBe(
