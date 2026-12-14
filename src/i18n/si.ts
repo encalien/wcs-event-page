@@ -467,6 +467,19 @@ const si = {
   },
   termsAndConditions: {
     pageTitle: "Pravila in pogoji sodelovanja",
+    organizer: {
+      title: "Organizator",
+      infoText: [
+        {
+          value:
+            "Dogodek organizira KINESIS REI, Katarina Muršec s.p., Žaucerjeva ulica 15, 1000 Ljubljana, Slovenija (matična številka 7347103000, davčna številka 37644386). Organizator ni zavezanec za DDV.",
+        },
+        {
+          value:
+            "Za vprašanja, odpovedi, prenose vstopnic in vse druge zahteve je kontakt info{'@'}kinesisrei.si.",
+        },
+      ],
+    },
     healthAndSafety: {
       title: "Zdravje in varnost",
       infoText: [
@@ -476,7 +489,7 @@ const si = {
         },
         {
           value:
-            "Udeleženi morajo upoštevati pravila dogodka in poskrbeti, da se obnašajo tako, da omejijo pojav ali resnost morebitnih zdravstvenih težav. To vključuje, vendar ni omejeno na:",
+            "Udeleženci morajo upoštevati pravila dogodka in poskrbeti, da se obnašajo tako, da omejijo pojav ali resnost morebitnih zdravstvenih težav. To vključuje, vendar ni omejeno na:",
           list: [
             "udeleženci se dogodka ne smejo udeležiti, če se počutijo slabo in/ali kažejo znake nalezljive bolezni,",
             "udeleženci morajo vzdrževati ustrezno higieno in redno uporabljati razkužila za roke,",
@@ -491,29 +504,33 @@ const si = {
         },
         {
           value:
-            "Udeleženci se s prijavo vnaprej strinjajo z vsemi morebitnimi dodatnimi zdravstvenimi in varnostnimi ukrepi, ki jih lahko kadar koli uvede organizator dogodka, vključno z, vendar ne omejeno na: obvezno uporabo obraznih mask, zahtevo za imunsko zaščito proti SARS-CoV-2, zahtevo za testiranje na SARS-CoV-2 itd.",
+            "Udeleženci se s prijavo vnaprej strinjajo z vsemi morebitnimi dodatnimi zdravstvenimi in varnostnimi ukrepi, ki jih lahko kadar koli uvede organizator dogodka.",
         },
       ],
     },
     cancelationPolicy: {
-      title: "Informacije o plačilu in pravila odpovedi",
+      title: "Prijava, plačilo in pravila odpovedi",
       infoText: [
         {
           value:
-            "Vse registracije veljajo za čakajoče, dokler organizator dogodka ne prejme plačila. Plačilo je potrebno poravnati v roku 7 dni, po prejemu plačila se registracija šteje za potrjeno. Če udeleženec plačila ne poravna v danem roku, si organizator dogodka pridržuje pravico preklicati registracijo. V takem primeru se mora udeleženec, ki vseeno želi sodelovati na dogodku, prijaviti ponovno in sicer po ceni, ki velja v času njegove nove prijave. Če plačilo prispe po roku in registracija ni preklicana, velja cena, ki je veljavna na dan plačila.",
+            "Prijave obdelujemo ročno. Oddaja prijavnega obrazca ne zagotavlja mesta: organizator dogodka lahko prijavo sprejme, jo uvrsti na čakalni seznam (npr. zaradi ravnovesja med številom leaderjev in followerjev) ali zavrne.",
         },
         {
           value:
-            "V primeru odpovedi s strani udeleženca, bomo ponudili vračilo kupnine v naslednjih stopnjah:",
+            "Ko je prijava sprejeta, udeleženec prejme email z navodili za plačilo in njegovo mesto je rezervirano. Plačilo je treba poravnati v 7 dneh od sprejema prijave; po prejemu plačila se prijava šteje za potrjeno. Če udeleženec plačila ne poravna v danem roku, si organizator dogodka pridržuje pravico preklicati prijavo. V takem primeru se mora udeleženec, ki vseeno želi sodelovati na dogodku, ponovno prijaviti, in sicer po ceni, ki velja v času njegove nove prijave. Če plačilo prispe po roku in prijava ni preklicana, velja cena, ki velja na dan plačila.",
+        },
+        {
+          value:
+            "V primeru odpovedi s strani udeleženca bomo ponudili vračilo kupnine v naslednjih stopnjah:",
           list: [
             "Za zahtevke za odpoved, prejete 6 tednov ali več pred začetkom dogodka, bo kupnina v celoti povrnjena.",
-            "Za zahtevke za odpoved, prejete manj kot 6 tednov, a vsaj 4 tedne pred začetkom dogodka, bo kupnina delno povrnjena - 50% prejetega plačila.",
+            "Za zahtevke za odpoved, prejete manj kot 6 tednov, a vsaj 4 tedne pred začetkom dogodka, bo povrnjenih 50 % prejetega plačila.",
             "Za zahtevke za odpoved, prejete manj kot 4 tedne pred začetkom dogodka, kupnina ne bo povrnjena.",
           ],
         },
         {
           value:
-            "Če udeleženec odpove udeležbo le na delu programa, ni upravičen do vračila kupnine ali podobnega vavčerja. Zamenjava vstopnice za cenejšo ni mogoča.",
+            "Če udeleženec odpove udeležbo le na delu programa, ni upravičen do vračila kupnine ali podobnega vavčerja.",
         },
         {
           value:
@@ -521,11 +538,11 @@ const si = {
         },
         {
           value:
-            "Udeleženec, ki se dogodka ne more udeležiti, lahko svojo vstopnico prenese na drugo osebo. Vodeči (leader), lahko prenese vstopnico samo na drugega vodečega. Sledeči (follower) lahko prenese vstopnico na vodečega ali sledečega. Vsi prenosi vstopnic morajo biti sporočeni v pisni obliki po e-pošti in potrjeni obema stranema s strani organizatorja. Brezplačne ali znižane vstopnice niso prenosljive.",
+            "Udeleženec, ki se dogodka ne more udeležiti, lahko svojo vstopnico prenese na drugo osebo. Vodeči (leader) lahko prenese vstopnico samo na drugega vodečega. Sledeči (follower) lahko prenese vstopnico na vodečega ali sledečega. Vsi prenosi vstopnic morajo biti sporočeni v pisni obliki po e-pošti in potrjeni obema stranema s strani organizatorja. Brezplačne in znižane vstopnice niso prenosljive; vstopnice članov skupin so prenosljive (glej Skupinski popust).",
         },
         {
           value:
-            "Organizator si pridržuje pravico do odpovedi dogodka zaradi premajhnega števila prijav ali višje sile (npr. požar, neurje, epidemija in druge naravne nesreče). V takšnih primerih bo imetnikom vstopnic povrnjena polna cena vstopnice ali pa bo podan vavčer - možnost prenosa vstopnice na prihodnji dogodek. Drugi zahtevki zoper organizatorja dogodka niso možni.",
+            "Organizator si pridržuje pravico do odpovedi dogodka zaradi premajhnega števila prijav ali višje sile (npr. požar, neurje, epidemija in druge naravne nesreče). V takšnih primerih bo imetnikom vstopnic povrnjena polna cena vstopnice ali pa bodo prejeli vavčer za prenos vstopnice na prihodnji dogodek; o tem odloči organizator, razen če udeležencem ponudi izbiro. Drugi zahtevki zoper organizatorja dogodka niso možni.",
         },
         {
           value:
@@ -550,6 +567,18 @@ const si = {
           value:
             "Popust ob prijavi ni upoštevan: vsi udeleženci plačajo redno ceno. Če se na dogodku prijavi (check-in) vsaj 10 članov skupine, vključno z vodjo skupine, se popust vrne v gotovini ob prihodu: 10 € vsakemu članu skupine in 50 % cene vikend paketa vodji skupine.",
         },
+        {
+          value:
+            "Če član skupine odpove udeležbo, se za ostale člane skupine nič ne spremeni, razen da je skupina do popusta upravičena le, če se na dogodku prijavi vsaj 10 članov.",
+        },
+        {
+          value:
+            "Vstopnice članov skupine so prenosljive po običajnih pravilih za prenos vstopnic. Popust se vrne le članom skupine: če je vstopnica prenesena na osebo, ki ni član skupine, ta oseba do popusta ni upravičena.",
+        },
+        {
+          value:
+            "Popusti se ne seštevajo. Če je udeleženec upravičen do več popustov, velja le najvišji.",
+        },
       ],
     },
     mediaUse: {
@@ -561,7 +590,7 @@ const si = {
         },
         {
           value:
-            "Udeleženci dogodka smejo tudi med dogodkom tudi sami fotografirati ali snemati. Takšna gradiva lahko prosto delijo po svoji presoji, organizator dogodka ne more biti odgovoren za primernost njihove uporabe.",
+            "Udeleženci dogodka smejo med dogodkom tudi sami fotografirati ali snemati. Takšna gradiva lahko prosto delijo po svoji presoji, organizator dogodka ne more biti odgovoren za primernost njihove uporabe.",
         },
         {
           value:
@@ -569,7 +598,7 @@ const si = {
         },
         {
           value:
-            "Objava posnetkov z delavnic ali nastopov ni dovoljena brez izrecnega dovoljenja organizatorja dogodka. Za objavo ostalih posnetkov, organizator ne zahteva nobenega dovoljenja, vendar si pridržuje pravico, da po lastni presoji zahteva odstranitev posnetkov, ki so po njegovem mnenju neprimerni ali škodljivi za ugled dogodka.",
+            "Objava posnetkov z delavnic ali nastopov ni dovoljena brez izrecnega dovoljenja organizatorja dogodka. Za objavo ostalih posnetkov organizator ne zahteva nobenega dovoljenja, vendar si pridržuje pravico, da po lastni presoji zahteva odstranitev posnetkov, ki so po njegovem mnenju neprimerni ali škodljivi za ugled dogodka.",
         },
       ],
     },
@@ -578,11 +607,15 @@ const si = {
       infoText: [
         {
           value:
-            "S prijavo se udeleženci strinjajo, da organizator dogodka zbira njihove osebne podatke in jih uporablja za statistiko, podajo informacij in/ali trženje prihodnjih dogodkov.",
+            "S prijavo se udeleženci strinjajo, da organizator dogodka zbira njihove osebne podatke in jih uporablja za obdelavo prijave, statistiko dogodka in obveščanje o dogodku. Udeleženci, ki se v prijavnem obrazcu prijavijo na obvestila, bodo občasno prejemali tudi informacije o prihodnjih dogodkih; od obveščanja se lahko kadar koli odjavijo.",
         },
         {
           value:
-            "Vsi zbrani podatki bodo varno shranjeni in dostopni samo orgnaizacijski ekipi. Organizator dogodka zagotavlja, da zbranih podatkov ne bo delil s tretjimi osebami.",
+            "Vsi zbrani podatki so varno shranjeni in dostopni samo organizacijski ekipi. Organizator dogodka podatkov ne bo prodal ali delil s tretjimi osebami, razen s ponudniki storitev, ki podatke hranijo ali obdelujejo v imenu organizatorja (npr. za prijavne obrazce in email).",
+        },
+        {
+          value:
+            "Udeleženci lahko na info{'@'}kinesisrei.si zahtevajo vpogled v svoje osebne podatke, njihov popravek ali izbris.",
         },
       ],
     },
@@ -595,7 +628,7 @@ const si = {
         },
         {
           value:
-            "Vse predmete, ki so najdeni med dogodkom, je treba prinesti organizatorju dogodka, ki jih bo do konca dogodka shranil v označenem prostoru za 'izgubljene in najdene predmete'. Vse take predmete lahko lastnik predmeta prevzame osebno do konca dogodka. Predmete, ki v času dogodka niso prevzeti, bo organizator dogodka hranil še 14 dni. V tem času lahko lastnik izgubljenega predmeta pisno preko e-pošte zahtevajo, da se njihovi predmeti vrnejo po pošti. V tem primeru nosi lastnik teh predmetov vse stroške pakiranja in dostave ter prevzema polno odgovornost za morebitno poškodbo, izgubo ali krajo, do katere lahko pride med dostavo.",
+            "Vse predmete, ki so najdeni med dogodkom, je treba prinesti organizatorju dogodka, ki jih bo do konca dogodka shranil v označenem prostoru za 'izgubljene in najdene predmete'. Vse take predmete lahko lastnik predmeta prevzame osebno do konca dogodka. Predmete, ki v času dogodka niso prevzeti, bo organizator dogodka hranil še 14 dni. V tem času lahko lastnik izgubljenega predmeta pisno po e-pošti zahteva, da se mu predmet vrne po pošti. V tem primeru nosi lastnik predmeta vse stroške pakiranja in dostave ter prevzema polno odgovornost za morebitno poškodbo, izgubo ali krajo, do katere lahko pride med dostavo.",
         },
       ],
     },
@@ -608,7 +641,7 @@ const si = {
         },
         {
           value:
-            "Udeleženci morajo sprejeti odločitve učiteljev in organizatorja dogodka sprejete kadarkoli med dogodkom in še posebej med avdicijo.",
+            "Udeleženci morajo sprejeti odločitve učiteljev in organizatorja dogodka, sprejete kadarkoli med dogodkom, še posebej med avdicijo.",
         },
         {
           value:
