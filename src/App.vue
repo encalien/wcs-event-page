@@ -1,37 +1,21 @@
 <script lang="ts">
-// Import components
 import HeaderComponent from "./components/HeaderComponent.vue";
 import FooterComponent from "./components/FooterComponent.vue";
 
 export default {
-  data() {
-    return {
-      currentPath: window.location.hash,
-    };
-  },
   components: {
     HeaderComponent,
     FooterComponent,
   },
   watch: {
-    $route() {
-      let lang =
-        typeof this.$route.params.lang === "string"
-          ? this.$route.params.lang
-          : "en";
-      this.$store.commit("changeLang", lang);
-
-      this.$i18n.locale = this.$store.state.lang;
-    },
-  },
-  created() {
-    if (window.location.pathname === "/") {
-      this.$router.replace("/en");
-    }
-  },
-  methods: {
-    scrollToTop() {
-      window.scrollTo(0, 0);
+    /** The language is the first part of the URL; pages without one are in English. */
+    "$route.params.lang": {
+      immediate: true,
+      handler(lang: unknown) {
+        const locale = typeof lang === "string" ? lang : "en";
+        this.$i18n.locale = locale;
+        document.documentElement.lang = locale === "si" ? "sl" : locale;
+      },
     },
   },
 };
@@ -45,5 +29,3 @@ export default {
   </main>
   <FooterComponent />
 </template>
-
-<style scoped></style>

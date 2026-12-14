@@ -253,7 +253,7 @@ const en = {
               ],
             },
             {
-              time: "14:30 - 16:00",
+              time: "14.30 - 16.00",
               items: [
                 {
                   topic: "Westie Lunch",
@@ -471,7 +471,7 @@ const en = {
   },
   notFound: {
     pageTitle: "Page not found",
-    description: `We could not find the page you were looking for. Please make sure you have typed the correct URL or <a href="/">navigate back to home page<a>.`,
+    description: `We could not find the page you were looking for. Please make sure you have typed the correct URL or <a href="/">navigate back to home page</a>.`,
   },
   termsAndConditions: {
     pageTitle: "Terms and Conditions",

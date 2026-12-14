@@ -563,7 +563,7 @@ export default {
               {{ $t("registration.form.terms.before") }}
 
               <router-link
-                :to="`/${$store.state.lang}/terms-and-conditions`"
+                :to="`/${$i18n.locale}/terms-and-conditions`"
                 target="_blank"
               >
                 {{ $t("registration.form.terms.link") }}
