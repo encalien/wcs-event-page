@@ -1,4 +1,5 @@
 <script lang="ts">
+// Page structure (days, slots, item types) comes from en.ts; the texts from the current language.
 import messages from "../../i18n/en";
 
 export default {
@@ -54,17 +55,15 @@ export default {
         <!-- Day -->
         <header class="day-heading bg-body-tertiary px-3 py-3">
           <div class="day-name fw-bold text-uppercase text-primary text-nowrap">
-            {{
-              day.date?.day ?? $t(`workshops.schedule.days[${dayIndex}].title`)
-            }}
+            {{ $t(`workshops.schedule.days[${dayIndex}].date.day`) }}
           </div>
 
           <div class="date-number fw-bold mt-2">
-            {{ day.date?.dayNumber ?? "" }}
+            {{ day.date.dayNumber }}
           </div>
 
           <div class="date-month text-body-secondary mt-1">
-            {{ day.date?.month ?? "" }}
+            {{ $t(`workshops.schedule.days[${dayIndex}].date.month`) }}
           </div>
         </header>
 
@@ -85,7 +84,11 @@ export default {
               class="time-column d-flex align-items-center px-3 py-2 text-body-secondary text-nowrap"
             >
               <span v-if="slot.time">
-                {{ slot.time }}
+                {{
+                  $t(
+                    `workshops.schedule.days[${dayIndex}].slots[${slotIndex}].time`
+                  )
+                }}
               </span>
             </div>
 

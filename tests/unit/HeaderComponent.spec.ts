@@ -11,9 +11,7 @@ const navLinks = (
 
 describe("HeaderComponent", () => {
   it("links every page in the current language", async () => {
-    const { wrapper, store } = await mountWithApp(HeaderComponent, "/si/");
-    store.commit("changeLang", "si");
-    await wrapper.vm.$nextTick();
+    const { wrapper } = await mountWithApp(HeaderComponent, "/si/");
 
     const hrefs = navLinks(wrapper).map((a) => a.attributes("href"));
 
@@ -59,6 +57,15 @@ describe("HeaderComponent", () => {
 
     expect(active.map((a) => a.attributes("href"))).toContain("/en/pricing");
     expect(active.map((a) => a.attributes("href"))).not.toContain("/en/");
+  });
+
+  it.each(["/en", "/en/"])("highlights Home on %s", async (path) => {
+    const { wrapper } = await mountWithApp(HeaderComponent, path);
+
+    const home = navLinks(wrapper)[0];
+
+    expect(home.attributes("href")).toBe("/en/");
+    expect(home.classes()).toContain("bg-light");
   });
 
   it("opens the mobile menu and closes it after a link is clicked", async () => {

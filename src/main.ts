@@ -1,55 +1,29 @@
 import { createApp } from "vue";
 import { createI18n } from "vue-i18n";
-import { createStore } from "vuex";
-import App from "./App.vue";
-import en from "./i18n/en";
-import si from "./i18n/si";
-import { routes } from "./router";
-import { createRouter, createWebHistory } from "vue-router";
-import "bootstrap/dist/css/bootstrap.min.css";
-import "./assets/main.css";
-
-/* import the fontawesome core */
+import { createWebHistory } from "vue-router";
 import { library } from "@fortawesome/fontawesome-svg-core";
-/* import font awesome icon component */
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
-/* import specific icons */
 import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
 import { faFacebookF, faInstagram } from "@fortawesome/free-brands-svg-icons";
 import { faBars } from "@fortawesome/free-solid-svg-icons";
+import App from "./App.vue";
+import en from "./i18n/en";
+import si from "./i18n/si";
+import { createAppRouter } from "./router";
+import "bootstrap/dist/css/bootstrap.min.css";
+import "./assets/main.css";
 
-// Create a new store instance.
-const store = createStore({
-  state() {
-    return {
-      lang: "en",
-    };
-  },
-  mutations: {
-    changeLang(state, lang) {
-      state.lang = lang;
-    },
-  },
-});
-
-/* add icons to the library */
 library.add(faEnvelope, faFacebookF, faInstagram, faBars);
 
+// The page language comes from the URL (/en/..., /si/...); App.vue keeps the locale in sync.
 const i18n = createI18n({
-  locale: "si",
+  locale: "en",
   fallbackLocale: "en",
   messages: { en, si },
-  // something vue-i18n options here ...
 });
 
-const router = createRouter({
-  history: createWebHistory(),
-  routes,
-});
-
-const app = createApp(App).component("font-awesome-icon", FontAwesomeIcon);
-
-app.use(router);
-app.use(store);
-app.use(i18n);
-app.mount("#app");
+createApp(App)
+  .component("font-awesome-icon", FontAwesomeIcon)
+  .use(createAppRouter(createWebHistory()))
+  .use(i18n)
+  .mount("#app");
