@@ -362,15 +362,23 @@ const si = {
     pageTitle: "Prijava",
     opensSoonText: "Prijave se odprejo kmalu.",
     registrationInfoText:
-      "Izpolni spodnji obrazec za prijavo na Winter Westie Weekend.<br>Prijave obdelujemo ročno; tvoje mesto ni potrjeno, dokler ne prejmeš emaila o sprejeti prijavi. <br><br> Pred prijavo prosim preberi <a href='/si/terms-and-conditions'>Splošne pogoje</a>.",
+      "Izpolni spodnji obrazec za prijavo na Winter Westie Weekend.<br>Pred prijavo prosim preberi <a href='/si/terms-and-conditions'>Splošne pogoje</a>.",
     coupleInfo: {
       title: "Prijava v paru",
       intro: "Če se prijavljaš s partnerjem_ko, upoštevaj naslednje:",
       items: [
-        "Oba partnerja se morata prijaviti na isti dogodek.",
         "Partnerja se morata prijaviti v nasprotnih vlogah (Leader + Follower).",
         "Vsak partner mora oddati svojo prijavo.",
         "Oba partnerja morata vpisati isti email svojega partnerja_ke, da lahko prijavi povežemo.",
+      ],
+    },
+    groupInfo: {
+      title: "Prijava v skupini",
+      intro: "Če se prijavljaš kot član_ica skupine, upoštevaj naslednje:",
+      items: [
+        "Vsak član skupine mora oddati svojo prijavo.",
+        "Kodo skupine vpiši v polje Koda skupine v prijavnem obrazcu.",
+        "Popust ob prijavi ni upoštevan; če skupina uspe, ga vrnemo v gotovini ob check-inu.",
       ],
     },
     statusInfo: {

@@ -362,15 +362,23 @@ const en = {
     pageTitle: "Registration",
     opensSoonText: "Registration opens soon.",
     registrationInfoText:
-      "Fill in the form below to register for Winter Westie Weekend.<br>Registrations are reviewed manually; your place is not confirmed until you receive an acceptance email. <br><br> Please read the following <a href='/en/terms-and-conditions'>Terms and Conditions</a> before registering.",
+      "Fill in the form below to register for Winter Westie Weekend.<br>Please read the following <a href='/en/terms-and-conditions'>Terms and Conditions</a> before registering.",
     coupleInfo: {
       title: "Signing up as a couple",
       intro: "If you are signing up with a partner, please keep in mind:",
       items: [
-        "Both partners must register for the same event.",
         "Partners must register in opposite roles (Leader + Follower).",
         "Each partner must submit their own registration form.",
         "Both partners must enter the same partner email so the registrations can be matched.",
+      ],
+    },
+    groupInfo: {
+      title: "Signing up as part of a group",
+      intro: "If you are signing up as part of a group, please keep in mind:",
+      items: [
+        "Each group member must submit their own registration form.",
+        "Enter your group code in the Group code field of the registration form.",
+        "Group discounts are not applied at registration; they are refunded in cash at check-in if the group succeeds.",
       ],
     },
     statusInfo: {
