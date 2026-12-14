@@ -173,6 +173,17 @@ describe("RegistrationPage", () => {
       eventConfig.groupDiscount = false; // restored in afterEach
       const { wrapper } = await mountWithApp(RegistrationPage);
       expect(wrapper.find("#groupCode").exists()).toBe(false);
+      expect(wrapper.text()).not.toContain(
+        wrapper.vm.$t("registration.groupInfo.title")
+      );
+    });
+
+    it("explains group sign-up when the event has a group discount", async () => {
+      eventConfig.groupDiscount = true; // restored in afterEach
+      const { wrapper } = await mountWithApp(RegistrationPage);
+      expect(wrapper.text()).toContain(
+        wrapper.vm.$t("registration.groupInfo.title")
+      );
     });
 
     it("is optional and sent trimmed when the event has a group discount", async () => {

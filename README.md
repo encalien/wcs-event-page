@@ -62,6 +62,7 @@ script as `groupCode`). Then add these texts to both `en.ts` and `si.ts`:
 
 - `workshops.pricing.groups`: `title`, `intro` (list of paragraphs), `rules` (list)
 - `registration.form.groupCode` and `registration.form.groupCodeHelp`
+- `registration.groupInfo`: `title`, `intro`, `items` (list), shown above the registration form
 - the group rules as a topic in `termsAndConditions` (the terms page shows every topic)
 
 ## Fixing shared code
