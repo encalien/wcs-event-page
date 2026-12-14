@@ -17,9 +17,10 @@ export default {
   <section
     class="min-vh-100 my-0 px-3 py-5 d-flex flex-column justify-content-center align-items-center text-center"
   >
+    <!-- Without a Facebook event (urls.facebook is ""), the flyer is not a link -->
     <a
       v-if="showFlyer"
-      :href="$t('urls.facebook')"
+      :href="$t('urls.facebook') || undefined"
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -38,6 +39,7 @@ export default {
         <font-awesome-icon icon="fa-regular fa-envelope" />
       </a>
       <a
+        v-if="$t('urls.facebook')"
         :href="$t('urls.facebook')"
         target="_blank"
         rel="noopener noreferrer"

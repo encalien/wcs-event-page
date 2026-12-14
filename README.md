@@ -70,6 +70,7 @@ script as `groupCode`). Then add these texts to both `en.ts` and `si.ts`:
 Before an event is announced, set `saveTheDate.enabled: true` in `src/event.config.ts`.
 Every URL then shows only a save the date page: the event name, `event.tba`, and the email
 and Facebook links (`contact.email`, `urls.facebook`).
+Leave `urls.facebook` empty (`""`) while there is no Facebook event: the Facebook link is then hidden everywhere.
 
 The page shows the flyer from `public/images/flyer.jpg` (every event uses this name: to change
 the flyer, replace the file). With no flyer yet, set `saveTheDate.flyer: false`.
