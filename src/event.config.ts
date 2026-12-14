@@ -23,7 +23,7 @@ const eventConfig = {
   /** false = registration page shows "Registration opens soon" instead of the form */
   registrationOpen: true,
   /** Price tier currently on sale, highlighted on the pricing page: 0 = first (Early Bird), 1, 2 */
-  currentPriceTier: 0,
+  currentPriceTier: 2,
   /**
    * true = pricing page shows the group discount section and the registration form asks for a group code.
    * Texts: workshops.pricing.groups and registration.form.groupCode in src/i18n/.
