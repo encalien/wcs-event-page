@@ -139,7 +139,7 @@ const si = {
                 {
                   topic: "Avdicija za Intermediate/Advanced",
                   description: "Studio 1",
-                  class: "party",
+                  class: "audition",
                 },
               ],
             },
