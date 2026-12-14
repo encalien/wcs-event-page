@@ -131,6 +131,7 @@ export default {
               </a>
 
               <a
+                v-if="$t('urls.facebook')"
                 :href="$t('urls.facebook')"
                 target="_blank"
                 rel="noopener noreferrer"
