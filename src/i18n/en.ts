@@ -11,7 +11,7 @@ const en = {
     email: "info{'@'}kinesisrei.si",
   },
   urls: {
-    facebook: "https://www.facebook.com/events/1021820947202921",
+    facebook: "",
     instagram: "#",
   },
   home: {
