@@ -29,10 +29,14 @@ const eventConfig = {
    * Texts: workshops.pricing.groups and registration.form.groupCode in src/i18n/.
    */
   groupDiscount: true,
-  /** Used by the (currently unused) Save the date page */
+  /**
+   * Save the date, for an event that is not announced yet.
+   * enabled: true = every URL shows only the save the date page (no menu, no other pages).
+   * flyer: true = it shows public/images/flyer.jpg; false = text only (no flyer yet).
+   */
   saveTheDate: {
-    flyer: "/images/flyer.png",
-    facebookEventUrl: "https://www.facebook.com/events/423860077298282",
+    enabled: false,
+    flyer: true,
   },
 };
 
