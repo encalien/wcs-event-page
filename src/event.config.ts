@@ -11,10 +11,10 @@ const eventConfig = {
   /** Folder on the server: /var/www/<domain>/ (read by deploy_scripts/deploy.sh) */
   domain: "winterwestieweekend.dance",
   /** Share image (public/images/...), 1200x627 */
-  ogImage: "/images/wws_2027_cover.jpg",
+  ogImage: "/images/flyer.jpg",
   /** Home page hero */
-  heroImage: "/images/wws_2027_cover.jpg",
-  heroImageMobile: "/images/wws_2027_cover.jpg",
+  heroImage: "/images/flyer.jpg",
+  heroImageMobile: "/images/flyer.jpg",
   /** Footer copyright year */
   year: 2027,
   /** Google Apps Script web app that receives registrations */
