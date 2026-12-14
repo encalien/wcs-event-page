@@ -3,73 +3,55 @@ import eventConfig from "../../event.config";
 
 export default {
   data() {
-    return { eventConfig };
+    return {
+      showFlyer: eventConfig.saveTheDate.flyer,
+      // Every event uses this file name (public/images/flyer.jpg): replace the file to change the flyer.
+      // Bound, not a plain src, so the build works on events that have no flyer file.
+      flyerUrl: "/images/flyer.jpg",
+    };
   },
 };
 </script>
 
 <template>
-  <section id="landing">
+  <section
+    class="min-vh-100 my-0 px-3 py-5 d-flex flex-column justify-content-center align-items-center text-center"
+  >
     <a
-      :href="eventConfig.saveTheDate.facebookEventUrl"
+      v-if="showFlyer"
+      :href="$t('urls.facebook')"
       target="_blank"
       rel="noopener noreferrer"
     >
-      <img :src="eventConfig.saveTheDate.flyer" alt="banner" id="banner" />
+      <img
+        :src="flyerUrl"
+        :alt="$t('event.name')"
+        class="flyer img-fluid rounded-2 mb-4"
+      />
     </a>
-    <h1>Coming soon!</h1>
-    <div id="social-icons" class="menu-item flex-container flex-container-row">
-      <a :href="'mailto:' + $t('contact.email')" class="menu-item-link">
-        <font-awesome-icon icon="fa-regular fa-envelope"></font-awesome-icon>
+
+    <h1 class="display-5 fw-bold mb-3">{{ $t("event.name") }}</h1>
+    <p class="fs-5 mb-4">{{ $t("event.tba") }}</p>
+
+    <div class="d-flex gap-3 fs-4">
+      <a :href="'mailto:' + $t('contact.email')" class="p-2" aria-label="Email">
+        <font-awesome-icon icon="fa-regular fa-envelope" />
       </a>
       <a
-        :href="eventConfig.saveTheDate.facebookEventUrl"
+        :href="$t('urls.facebook')"
         target="_blank"
-        class="menu-item-link"
+        rel="noopener noreferrer"
+        class="p-2"
+        aria-label="Facebook"
       >
-        <font-awesome-icon icon="fa-brands fa-facebook-f"></font-awesome-icon>
+        <font-awesome-icon icon="fa-brands fa-facebook-f" />
       </a>
     </div>
   </section>
 </template>
 
 <style scoped>
-#banner {
-  max-width: 70vw;
-  max-height: 50vh;
-  margin-bottom: 2rem;
-}
-
-#landing {
-  color: var(--dark-1);
-  width: 100vw;
-  height: 100vh;
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-
-h1 {
-  font-weight: bold;
-}
-
-#social-icons {
-  height: 40px;
-  margin: 0 2rem;
-}
-
-#social-icons > .flex-item {
-  flex: 1 0 50%;
-}
-
-.menu-item-link {
-  font-size: 1.2rem;
-  font-weight: bold;
-  display: block;
-  width: 100%;
-  padding: 0.5rem;
-  cursor: pointer;
+.flyer {
+  max-height: 60vh;
 }
 </style>

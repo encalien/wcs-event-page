@@ -12,10 +12,10 @@ Content files (the only files that may change on an event branch):
 
 | Path | What's in it |
 | --- | --- |
-| `src/event.config.ts` | Title, domain, images, year, registration script URL, registration open/closed, group discount on/off |
+| `src/event.config.ts` | Title, domain, images, year, registration script URL, registration open/closed, group discount on/off, save the date mode |
 | `src/i18n/en.ts`, `src/i18n/si.ts` | All page text (English / Slovenian) |
 | `src/assets/theme.css` | Event colours |
-| `public/` | Images and other static files |
+| `public/` | Images and other static files; the flyer is always `public/images/flyer.jpg` |
 
 Everything else is shared code. Git hooks block committing or pushing shared-code
 changes on an `events/*` branch (allowed paths are listed in `.githooks/content-files`).
@@ -64,6 +64,15 @@ script as `groupCode`). Then add these texts to both `en.ts` and `si.ts`:
 - `registration.form.groupCode` and `registration.form.groupCodeHelp`
 - `registration.groupInfo`: `title`, `intro`, `items` (list), shown above the registration form
 - the group rules as a topic in `termsAndConditions` (the terms page shows every topic)
+
+## Save the date
+
+Before an event is announced, set `saveTheDate.enabled: true` in `src/event.config.ts`.
+Every URL then shows only a save the date page: the event name, `event.tba`, and the email
+and Facebook links (`contact.email`, `urls.facebook`).
+
+The page shows the flyer from `public/images/flyer.jpg` (every event uses this name: to change
+the flyer, replace the file). With no flyer yet, set `saveTheDate.flyer: false`.
 
 ## Fixing shared code
 
