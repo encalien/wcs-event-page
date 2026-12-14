@@ -1,22 +1,23 @@
 <script lang="ts">
 import eventConfig from "../../event.config";
+import messages from "../../i18n/en";
 type Role = "Leader" | "Follower" | "";
 type PairingMode = "solo" | "paired";
 
-type TouchedFields = {
-  firstName: boolean;
-  lastName: boolean;
-  email: boolean;
-  role: boolean;
-  partnerEmail: boolean;
-  terms: boolean;
-};
+type Field =
+  | "firstName"
+  | "lastName"
+  | "email"
+  | "role"
+  | "partnerEmail"
+  | "terms";
 
-const GOOGLE_SCRIPT_URL = eventConfig.registrationScriptUrl;
+const isEmail = (value: string) => /^\S+@\S+\.\S+$/.test(value.trim());
 
 export default {
   data() {
     return {
+      messages,
       registrationOpen: eventConfig.registrationOpen,
       groupDiscount: eventConfig.groupDiscount,
 
@@ -40,6 +41,7 @@ export default {
       submitted: false,
       errorMessage: "",
 
+      /** Fields to show validation errors for: after the person leaves them, or after submitting */
       touched: {
         firstName: false,
         lastName: false,
@@ -47,21 +49,25 @@ export default {
         role: false,
         partnerEmail: false,
         terms: false,
-      } as TouchedFields,
+      } as Record<Field, boolean>,
     };
   },
 
   computed: {
+    /** Info sections above the form: registration.<key> with title, intro and items. */
+    infoSections(): { key: string; items: string[] }[] {
+      const keys = ["coupleInfo", ...(this.groupDiscount ? ["groupInfo"] : [])];
+      // groupInfo exists only on events with a group discount, so texts are looked up loosely
+      const texts = this.messages.registration as any;
+      return keys.map((key) => ({ key, items: texts[key]?.items ?? [] }));
+    },
+
     emailValid(): boolean {
-      return /^\S+@\S+\.\S+$/.test(this.email.trim());
+      return isEmail(this.email);
     },
 
     partnerEmailValid(): boolean {
-      if (this.pairingMode === "solo") {
-        return true;
-      }
-
-      return /^\S+@\S+\.\S+$/.test(this.partnerEmail.trim());
+      return this.pairingMode === "solo" || isEmail(this.partnerEmail);
     },
 
     formValid(): boolean {
@@ -86,29 +92,20 @@ export default {
   },
 
   methods: {
-    toggleWorkshopLevelInfo() {
-      this.showWorkshopLevelInfo = !this.showWorkshopLevelInfo;
-    },
-
-    markTouched(field: keyof TouchedFields) {
+    markTouched(field: Field) {
       this.touched[field] = true;
-    },
-
-    markAllTouched() {
-      this.touched.firstName = true;
-      this.touched.lastName = true;
-      this.touched.email = true;
-      this.touched.role = true;
-      this.touched.terms = true;
-
-      if (this.pairingMode === "paired") {
-        this.touched.partnerEmail = true;
-      }
     },
 
     async submitRegistration() {
       this.errorMessage = "";
-      this.markAllTouched();
+      Object.assign(this.touched, {
+        firstName: true,
+        lastName: true,
+        email: true,
+        role: true,
+        terms: true,
+        partnerEmail: this.pairingMode === "paired",
+      });
 
       if (!this.formValid) {
         return;
@@ -133,7 +130,7 @@ export default {
       };
 
       try {
-        const response = await fetch(GOOGLE_SCRIPT_URL, {
+        const response = await fetch(eventConfig.registrationScriptUrl, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain",
@@ -190,7 +187,11 @@ export default {
           </h2>
 
           <ol class="mb-0 ps-4">
-            <li v-for="(_, i) in 3" :key="i" class="mb-3 ps-1">
+            <li
+              v-for="(_, i) in messages.registration.statusInfo.items"
+              :key="i"
+              class="mb-3 ps-1"
+            >
               <strong>
                 {{ $t(`registration.statusInfo.items[${i}].title`) }}
               </strong>
@@ -202,19 +203,23 @@ export default {
           </ol>
         </section>
 
-        <!-- Couple information -->
-        <section class="mb-5">
+        <!-- Signing up as a couple / as part of a group -->
+        <section
+          v-for="section in infoSections"
+          :key="section.key"
+          class="mb-5"
+        >
           <h2 class="h4 fw-bold mb-2">
-            {{ $t("registration.coupleInfo.title") }}
+            {{ $t(`registration.${section.key}.title`) }}
           </h2>
 
           <p class="mb-2">
-            {{ $t("registration.coupleInfo.intro") }}
+            {{ $t(`registration.${section.key}.intro`) }}
           </p>
 
           <ul class="mb-0 ps-4">
-            <li v-for="(_, i) in 4" :key="i" class="mb-1">
-              {{ $t(`registration.coupleInfo.items[${i}]`) }}
+            <li v-for="(_, i) in section.items" :key="i" class="mb-1">
+              {{ $t(`registration.${section.key}.items[${i}]`) }}
             </li>
           </ul>
         </section>
@@ -233,16 +238,7 @@ export default {
         <!-- Form -->
         <form v-else novalidate @submit.prevent="submitRegistration">
           <!-- Honeypot for spam bots: hidden from people and screen readers -->
-          <div
-            aria-hidden="true"
-            style="
-              position: absolute;
-              left: -10000px;
-              width: 1px;
-              height: 1px;
-              overflow: hidden;
-            "
-          >
+          <div class="honeypot" aria-hidden="true">
             <label for="website">Website</label>
             <input
               id="website"
@@ -352,35 +348,23 @@ export default {
             </legend>
 
             <div class="d-flex gap-4">
-              <div class="form-check">
+              <div
+                v-for="option in ['Leader', 'Follower']"
+                :key="option"
+                class="form-check"
+              >
                 <input
-                  id="roleLeader"
+                  :id="`role${option}`"
                   v-model="role"
                   type="radio"
                   class="form-check-input"
-                  value="Leader"
+                  :value="option"
                   name="role"
                   @change="markTouched('role')"
                 />
 
-                <label class="form-check-label" for="roleLeader">
-                  {{ $t("registration.form.role.leader") }}
-                </label>
-              </div>
-
-              <div class="form-check">
-                <input
-                  id="roleFollower"
-                  v-model="role"
-                  type="radio"
-                  class="form-check-input"
-                  value="Follower"
-                  name="role"
-                  @change="markTouched('role')"
-                />
-
-                <label class="form-check-label" for="roleFollower">
-                  {{ $t("registration.form.role.follower") }}
+                <label class="form-check-label" :for="`role${option}`">
+                  {{ $t(`registration.form.role.${option.toLowerCase()}`) }}
                 </label>
               </div>
             </div>
@@ -391,34 +375,26 @@ export default {
           </fieldset>
 
           <!-- Pairing -->
-          <div class="mb-4">
-            <div class="form-check mb-2">
+          <div class="mb-4 d-grid gap-2">
+            <div
+              v-for="(id, mode) in {
+                solo: 'pairingSolo',
+                paired: 'pairingPaired',
+              }"
+              :key="mode"
+              class="form-check mb-0"
+            >
               <input
-                id="pairingSolo"
+                :id="id"
                 v-model="pairingMode"
                 type="radio"
                 class="form-check-input"
                 name="pairingMode"
-                value="solo"
+                :value="mode"
               />
 
-              <label class="form-check-label" for="pairingSolo">
-                {{ $t("registration.form.pairing.solo") }}
-              </label>
-            </div>
-
-            <div class="form-check">
-              <input
-                id="pairingPaired"
-                v-model="pairingMode"
-                type="radio"
-                class="form-check-input"
-                name="pairingMode"
-                value="paired"
-              />
-
-              <label class="form-check-label" for="pairingPaired">
-                {{ $t("registration.form.pairing.paired") }}
+              <label class="form-check-label" :for="id">
+                {{ $t(`registration.form.pairing.${mode}`) }}
               </label>
             </div>
           </div>
@@ -491,7 +467,7 @@ export default {
                 class="border-0 bg-transparent p-0 ms-1 text-primary text-decoration-underline"
                 style="font-size: inherit"
                 :aria-expanded="showWorkshopLevelInfo"
-                @click="toggleWorkshopLevelInfo"
+                @click="showWorkshopLevelInfo = !showWorkshopLevelInfo"
               >
                 {{ $t("registration.workshopLevels.why") }}
               </button>
@@ -510,7 +486,11 @@ export default {
               </p>
 
               <ul class="mb-3 ps-4">
-                <li v-for="(_, i) in 2" :key="i" class="mb-1">
+                <li
+                  v-for="(_, i) in messages.registration.workshopLevels.levels"
+                  :key="i"
+                  class="mb-1"
+                >
                   <strong>
                     {{ $t(`registration.workshopLevels.levels[${i}].title`) }}
                   </strong>
@@ -622,3 +602,14 @@ export default {
     </div>
   </section>
 </template>
+
+<style scoped>
+/* Honeypot for spam bots: off-screen, so people never see it */
+.honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+</style>
