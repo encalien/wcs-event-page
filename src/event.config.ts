@@ -35,8 +35,8 @@ const eventConfig = {
    * flyer: true = it shows public/images/flyer.jpg; false = text only (no flyer yet).
    */
   saveTheDate: {
-    enabled: false,
-    flyer: true,
+    enabled: true,
+    flyer: false,
   },
 };
 
