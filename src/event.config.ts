@@ -21,7 +21,7 @@ const eventConfig = {
   registrationScriptUrl:
     "https://script.google.com/macros/s/AKfycbzjphIXmZdYkJoR4jTaLhaRSidNmFBYIlN05thpjTMd9xqsIXEuz_FAUn2pK7AHJa4J6w/exec",
   /** false = registration page shows "Registration opens soon" instead of the form */
-  registrationOpen: false,
+  registrationOpen: true,
   /** Price tier currently on sale, highlighted on the pricing page: 0 = first (Early Bird), 1, 2 */
   currentPriceTier: 0,
   /**
