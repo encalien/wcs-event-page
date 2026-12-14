@@ -64,21 +64,6 @@ hr {
   opacity: 1;
 }
 
-/* flex */
-.flex-container {
-  display: flex;
-  justify-content: center;
-}
-
-.flex-container-row {
-  flex-direction: row !important;
-}
-
-.flex-item {
-  flex: 1 1 auto;
-  padding: 1rem;
-}
-
 /* buttons */
 .btn {
   display: flex;
@@ -112,15 +97,5 @@ hr {
 
   section {
     margin-top: 2rem;
-  }
-
-  .flex-container {
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-  }
-
-  .flex-item {
-    padding: 0;
   }
 }
