@@ -80,7 +80,7 @@ const en = {
           description: [
             "László Tárkányi is an international West Coast Swing dancer, instructor, coach, judge, event director, and dance enthusiast.",
             "Starting with ballroom in 2003 and succeeding in boogie-woogie competitions, László discovered West Coast Swing in 2008. In WCS, he found a dance that works with almost all music genres, offering endless creativity. For him, it's like real life—you follow simple rules and can create anything beyond imagination.",
-            "He was a founding member of the award-winning Swingshot WCS Formation team. After a successful team career, he excelled individually, reaching the All-Star division. In 2016, he became a certified instructor and continues to learn from top names like Robert Royston, Brandi Guild, and others.",
+            "He was a founding member of the award-winning Swingshot WCS Formation team. After a successful team career, he excelled individually, reaching the All-Star division, where he still competes successfully. In 2016, he became a certified instructor and continues to learn from top names like Robert Royston, Brandi Guild, and others.",
             "László loves teaching WCS. Since 2013, he has taught weekly classes, workshops, private lessons, and coaching sessions. He has been invited to teach in countries like Austria, Germany, Italy, and the U.S. He is based in Cologne, where he grows the local community.",
             "Judith began dancing West Coast Swing in 2017 in Cologne. She quickly became a local inspiration and started teaching. As the organizer of Westie Brunches, Cologne Summer Swing, Carnival Swing Cologne, and Cologne Swing Weekend, she is a key figure in the German community.",
             "Judith has been coached by top professionals like Robert Royston, Karin Kakun, Semion Ovsiannikov, Maria Elizarova, and Paul Warden. She successfully competes in the European circuit in Strictly Swing and Jack & Jill, and dances in the Advanced division.",
@@ -114,7 +114,7 @@ const en = {
                 {
                   topic: "Back to Basics",
                   description:
-                    "Included in Full pass, as well as Friday party entrance fee.",
+                    "Included in the Full Pass and in the Friday party ticket.",
                   class: "class",
                 },
               ],
@@ -124,7 +124,7 @@ const en = {
               items: [
                 {
                   topic: "Party",
-                  description: "Entrance fee 10 eur - included in Full pass.",
+                  description: "Entrance fee €10, included in the Full Pass.",
                   class: "party",
                 },
               ],
@@ -208,7 +208,7 @@ const en = {
               items: [
                 {
                   topic: "Party",
-                  description: "Entrance fee 10 eur - included in Full pass.",
+                  description: "Entrance fee €10, included in the Full Pass.",
                   class: "party",
                 },
               ],
@@ -323,7 +323,7 @@ const en = {
     venue: [
       {
         locationText:
-          "All program will be held at BastArts studio, located at:",
+          "The whole program will take place at the BastArts studio, located at:",
         address: {
           name: "BastArts Academy",
           address: "Ob železnici 14",
@@ -332,7 +332,7 @@ const en = {
         },
         parkingTitle: "Parking",
         parkingText:
-          "Parking is possilble on the gravel parking lot, immediately to the right after passing the train tracks.",
+          "Parking is possible on the gravel parking lot, immediately to the right after passing the train tracks.",
         accessText:
           "Access to the venue is straight on from the parking barrier, and up the outside stairs to the first floor.",
         mapSrc:
@@ -369,7 +369,7 @@ const en = {
       items: [
         "Partners must register in opposite roles (Leader + Follower).",
         "Each partner must submit their own registration form.",
-        "Both partners must enter the same partner email so the registrations can be matched.",
+        "Each partner must enter the other's email address, the one they register with, so we can match the registrations.",
       ],
     },
     groupInfo: {
@@ -503,7 +503,7 @@ const en = {
             "participants must maintain good hygiene and regularly use hand disinfectants,",
             "participants should stay properly hydrated,",
             "participants must not take part in any activity they know could be risky for them,",
-            "participants must not force or encourage other attendees to take part in or perform any movements that could be dangerous to them,",
+            "participants must not force or encourage other attendees to take part in or perform any movements that could be dangerous to them.",
           ],
         },
         {

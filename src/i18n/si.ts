@@ -68,7 +68,7 @@ const si = {
           description: [
             "Lotte se je kot otrok najprej posvetila gimnastiki, pri štirinajstih pa je svoje gibanje usmerila v ples. Začela je s hip-hopom in partnerskimi plesi, kmalu pa je začela poučevati solo ure in z veseljem delila svojo strast do gibanja.",
             "Ko je odkrila West Coast Swing, se ji je odprl svet ustvarjalnosti in povezovanja. Ples je zanjo postal način izražanja, igranja z ritmom in preoblikovanja glasbe v osebno zgodbo.",
-            "Na njen slog poučevanja močno vplivata psihologija in pedagogika, ki sta tudi njen poklicno ozadje. Pri urah si prizadeva ustvariti varen prostor, v katerem se udeleženci lahko razvijajo zavestno in zdravo. Lotte je iskreno hvaležna, da je del WCS skupnosti prav v tem času.",
+            "Na njen slog poučevanja močno vplivata psihologija in pedagogika, ki sta tudi njeno poklicno ozadje. Pri urah si prizadeva ustvariti varen prostor, v katerem se udeleženci lahko razvijajo zavestno in zdravo. Lotte je iskreno hvaležna, da je del WCS skupnosti prav v tem času.",
             "Flo se je z WCS prvič srečal leta 2018 v Gradcu. Takoj so ga pritegnili kreativnost, komunikacija in svoboda, ki jih ponuja ta ples. Pred tem je plesal več partnerskih plesov, a WCS mu je ponudil širši prostor za raziskovanje.",
             "Tekmuje v WSDC All Star kategoriji, vodi tedenske ure v Berlinu in veliko potuje kot učitelj. Poleg plesnega znanja ima tudi močno glasbeno ozadje - na konservatoriju v Eisenstadtu je študiral violino in klavir. Trenutno opravlja več kot 630-urno mentorsko izobraževanje za učitelja joge in redno obiskuje baletne ure, da izpopolni svoje gibanje.",
             "Flojev stil poučevanja je analitičen in strukturiran. Vedno poskuša povezati različne pristope znotraj WCS-a in ustvariti jasen, celovit učni proces. V njegovih urah lahko pričakujete veliko kreativnosti, komunikacije in tehnične natančnosti.",
@@ -80,10 +80,10 @@ const si = {
           description: [
             "László Tárkányi je mednarodno poznan plesalec West Coast Swinga, inštruktor, trener, sodnik, organizator in navdušenec nad tem plesom.",
             "Po začetku z družabnim plesom leta 2003 in uspehih v boogie-woogie sceni, je László leta 2008 odkril West Coast Swing. V njem je našel ples, ki ga je mogoče plesati na skoraj vse glasbene zvrsti, in kjer lahko slediš osnovnim pravilom ter ustvariš karkoli, kar domišljija dopušča.",
-            "Bil je del nagrajene ekipe Swingshot West Coast Swing. Kasneje je uspel tudi individualno, prebil se je v All-Star divizijo, kjer še vedno uspešno tekmuje. Leta 2016 je postal certificiran inštruktor in se še naprej izobražuje pri svetovno priznanih učiteljih.",
-            "László poučuje od leta 2013, vodi redne tečaje, delavnice, individualne ure in mentorstva. Povabili so ga, da poučuje v državah, kot so Avstrija, Nemčija, Italija in ZDA. Bazi ima v Kölnu, kjer širi lokalno skupnost in nudi različne učne priložnosti.",
-            "Judith je začela plesati West Coast Swing leta 2017 v Kölnu in kmalu začela poučevati. Kot organizatorka Westie Brunchov in dogodkov, kot so Cologne Summer Swing in Cologne Swing Weekend, je postala osrednja figura nemške skupnosti.",
-            "Judith so trenirali priznani profesionalci, kot so Robert Royston in Maria Elizarova. Uspešno tekmuje v evropskih kategorijah Strictly Swing in Jack & Jill ter pleše v Advanced diviziji.",
+            "Bil je del nagrajene ekipe Swingshot West Coast Swing. Kasneje je uspel tudi individualno, prebil se je v All-Star divizijo, kjer še vedno uspešno tekmuje. Leta 2016 je postal certificiran inštruktor in se še naprej izobražuje pri svetovno priznanih učiteljih, kot so Robert Royston, Brandi Guild in drugi.",
+            "László poučuje od leta 2013, vodi redne tečaje, delavnice, individualne ure in mentorstva. Povabili so ga, da poučuje v državah, kot so Avstrija, Nemčija, Italija in ZDA. Živi v Kölnu, kjer širi lokalno skupnost in nudi različne učne priložnosti.",
+            "Judith je začela plesati West Coast Swing leta 2017 v Kölnu in kmalu začela poučevati. Kot organizatorka Westie Brunchov in dogodkov Cologne Summer Swing, Carnival Swing Cologne in Cologne Swing Weekend je postala osrednja figura nemške skupnosti.",
+            "Judith so trenirali priznani profesionalci, kot so Robert Royston, Karin Kakun, Semion Ovsiannikov, Maria Elizarova in Paul Warden. Uspešno tekmuje v evropskih kategorijah Strictly Swing in Jack & Jill ter pleše v Advanced diviziji.",
             "Njuni tečaji so znani po zabavnem vzdušju, tehničnem poučevanju in navdušenju, s katerim prenašata svoje znanje na učence.",
           ],
         },
@@ -104,7 +104,7 @@ const si = {
         {
           date: {
             day: "Petek",
-            month: "Februar",
+            month: "februar",
             dayNumber: 12,
           },
           slots: [
@@ -114,7 +114,7 @@ const si = {
                 {
                   topic: "Back to Basics",
                   description:
-                    "Vključeno v Full pass, prav tako vstopnina za petkovo zabavo.",
+                    "Vključeno v vikend paket in v vstopnino za petkovo zabavo.",
                   class: "class",
                 },
               ],
@@ -124,7 +124,7 @@ const si = {
               items: [
                 {
                   topic: "Party",
-                  description: "Vstopnina 10 EUR - vključena v Full pass.",
+                  description: "Vstopnina 10 €, vključena v vikend paket.",
                   class: "party",
                 },
               ],
@@ -134,7 +134,7 @@ const si = {
         {
           date: {
             day: "Sobota",
-            month: "Februar",
+            month: "februar",
             dayNumber: 13,
           },
           slots: [
@@ -208,7 +208,7 @@ const si = {
               items: [
                 {
                   topic: "Party",
-                  description: "Vstopnina 10 EUR - vključena v Full pass.",
+                  description: "Vstopnina 10 €, vključena v vikend paket.",
                   class: "party",
                 },
               ],
@@ -218,7 +218,7 @@ const si = {
         {
           date: {
             day: "Nedelja",
-            month: "Februar",
+            month: "februar",
             dayNumber: 14,
           },
           slots: [
@@ -269,9 +269,9 @@ const si = {
     pricing: {
       pageTitle: "Cenik",
       description: [
-        "Za ta dogodek bomo imeli tri cenovne razrede, ki temeljijo na številu in vrstnem redu POTRJENIH prijav.",
+        "Za ta dogodek bomo imeli tri cenovne razrede, ki temeljijo na številu in vrstnem redu SPREJETIH prijav.",
         "Prva cena velja za prvih 10 sprejetih prijav. Srednja cena velja za naslednjih 10 sprejetih prijav. Zadnja cena velja za vse prijave, sprejete po tem.",
-        "Kotizacija mora biti v celoti poravnana v 7 dneh od potrditve prijave, da ostane cena in prijava veljavna. Če plačilo v določenem roku ne prispe, bo prijava preklicana in udeleženec se bo moral ponovno prijaviti po ceni, ki velja ob času nove prijave.",
+        "Kotizacija mora biti v celoti poravnana v 7 dneh od sprejema prijave, da ostane cena in prijava veljavna. Če plačilo v določenem roku ne prispe, bo prijava preklicana in udeleženec se bo moral ponovno prijaviti po ceni, ki velja ob času nove prijave.",
       ],
       partyEntrance:
         "Vstopnina za posamezen plesni večer bo 10 € na osebo in bo na voljo na vratih, če bo še dovolj prostora.",
@@ -369,7 +369,7 @@ const si = {
       items: [
         "Partnerja se morata prijaviti v nasprotnih vlogah (Leader + Follower).",
         "Vsak partner mora oddati svojo prijavo.",
-        "Oba partnerja morata vpisati isti email svojega partnerja_ke, da lahko prijavi povežemo.",
+        "Vsak partner_ka mora vpisati email drugega, in sicer tistega, s katerim se prijavi, da lahko prijavi povežemo.",
       ],
     },
     groupInfo: {
@@ -390,7 +390,7 @@ const si = {
         },
         {
           title: "Prijava sprejeta",
-          text: "Ko bo tvoje mesto na dogodku potrjeno, prejmeš email z navodili za plačilo. Za plačilo imaš 7 dni; če ga ne prejmemo pravočasno, lahko prijavo prekličemo. Cena se določi glede na datum sprejema prijave in ne datum oddaje obrazca.",
+          text: "Ko bo tvoje mesto na dogodku sprejeto, prejmeš email z navodili za plačilo. Za plačilo imaš 7 dni; če ga ne prejmemo pravočasno, lahko prijavo prekličemo. Cena se določi glede na datum sprejema prijave in ne datum oddaje obrazca.",
         },
         {
           title: "Prijava potrjena",
@@ -426,7 +426,7 @@ const si = {
       email: "Email",
       country: "Država",
       role: {
-        label: "Delavnic se želim udeležiti kot:",
+        label: "Delavnic se želim udeležiti kot",
         leader: "Leader",
         follower: "Follower",
       },
@@ -474,7 +474,7 @@ const si = {
     description: `Strani, ki jo iščeš, nismo mogli prikazati. Preveri, da je URL pravilno vpisan, ali se <a href="/">vrni na prvo stran</a>.`,
   },
   termsAndConditions: {
-    pageTitle: "Pravila in pogoji sodelovanja",
+    pageTitle: "Splošni pogoji",
     organizer: {
       title: "Organizator",
       infoText: [
@@ -503,7 +503,7 @@ const si = {
             "udeleženci morajo vzdrževati ustrezno higieno in redno uporabljati razkužila za roke,",
             "udeleženci naj poskrbijo za ustrezno hidracijo,",
             "udeleženci se ne smejo udeleževati nobene dejavnosti, za katero vedo, da bi lahko bila zanje tvegana,",
-            "udeleženci ne smejo siliti ali spodbujati soudeležencev k sodelovanju ali izvajanju kakršnih koli dejavnosti, ki bi lahko soudeležencem bile nevarne,",
+            "udeleženci ne smejo siliti ali spodbujati soudeležencev k sodelovanju ali izvajanju kakršnih koli dejavnosti, ki bi lahko soudeležencem bile nevarne.",
           ],
         },
         {
@@ -594,7 +594,7 @@ const si = {
       infoText: [
         {
           value:
-            "Z registracijo se udeleženci strinjajo, da lahko organizator dogodka ali druga oseba po navodilu organizatorja dogodka med dogodkom zbira grafično gradivo, ki vsebuje podobo udeležencev, vključno, a ne omejeno na video posnetke, fotografije, avdio posnetke itd. Ves grafični material, pridobljen med dogodkom, se lahko javno objavi, deli na družbenih omrežjih in/ali uporabi v promocijske namene za prihodnje dogodke.",
+            "S prijavo se udeleženci strinjajo, da lahko organizator dogodka ali druga oseba po navodilu organizatorja dogodka med dogodkom zbira grafično gradivo, ki vsebuje podobo udeležencev, vključno, a ne omejeno na video posnetke, fotografije, avdio posnetke itd. Ves grafični material, pridobljen med dogodkom, se lahko javno objavi, deli na družbenih omrežjih in/ali uporabi v promocijske namene za prihodnje dogodke.",
         },
         {
           value:
