@@ -445,69 +445,117 @@ const en = {
   },
   termsAndConditions: {
     pageTitle: "Terms and Conditions",
+    organizer: {
+      title: "Organizer",
+      infoText: [
+        {
+          value:
+            "The event is organized by KINESIS REI, Katarina Muršec s.p., Žaucerjeva ulica 15, 1000 Ljubljana, Slovenia (registration number 7347103000, tax number 37644386). The organizer is not registered for VAT.",
+        },
+        {
+          value:
+            "For questions, cancellations, ticket transfers and any other requests, contact us at info{'@'}kinesisrei.si.",
+        },
+      ],
+    },
     healthAndSafety: {
       title: "Health and safety",
       infoText: [
         {
           value:
-            "There is a risk of physical injuries during sport activities. It is the participants' responsibility and decision to take part in any particular activity during the event. Attendees participate in the event at their own risk. Organizer does not take any responsibility for participants' physical injuries or health issues.",
+            "There is a risk of physical injuries during sport activities. It is the participants' responsibility and decision to take part in any particular activity during the event. Attendees participate in the event at their own risk. The event organizer does not take any responsibility for participants' physical injuries or health issues.",
         },
         {
           value:
-            "Participants are required to follow event rules and make sure they behave in a manner that would limit the occurrance or severity of any possible health issues. This includes but is not limited to:",
+            "Participants are required to follow the event rules and behave in a manner that limits the occurrence or severity of any possible health issues. This includes but is not limited to:",
           list: [
-            "participants should not be present at the event if they are feeling sick and show symptoms of infectious disease,",
-            "participants should maintain good hygene and regularly use hand desinfectants,",
-            "participants should stay properly hydated,",
-            "participants should not take part in any activity for which they know could be risky for them due to a preexisting condition,",
-            "participants should not force or encourage other attendees to take part or perform any movements that could be dangerous to the other attendees,",
+            "participants must not attend the event if they feel sick and/or show symptoms of an infectious disease,",
+            "participants must maintain good hygiene and regularly use hand disinfectants,",
+            "participants should stay properly hydrated,",
+            "participants must not take part in any activity they know could be risky for them,",
+            "participants must not force or encourage other attendees to take part in or perform any movements that could be dangerous to them,",
           ],
         },
         {
           value:
-            "Should a participant knowingly behave in a risky way, especially if the behaviour could be dangerous to other participants, the event director reserves the right to limit access to the event to such a participant.",
+            "Should a participant knowingly behave in a risky way, especially if the behaviour could be dangerous to other participants, the event organizer reserves the right to limit that participant's access to the event without a refund.",
         },
         {
           value:
-            "Participants agree to any potential additional health and safety measures that may or may not be implemented by the event organizer at any time, including but not limited to: usage of face masks, SARS-CoV-2 vaccination policy, SARS-CoV-2 test policy etc.",
+            "By registering, participants agree to any additional health and safety measures the event organizer may introduce at any time.",
         },
       ],
     },
     cancelationPolicy: {
-      title: "Payment information and cancellation policy",
+      title: "Registration, payment and cancellation policy",
       infoText: [
         {
           value:
-            "All registrations are considered pending until a payment is received. Payment is due in 7 days, after we receive the payment, the ticket is considered confirmed. Should a participant fail to pay for their ticket in due time, the event organizer reserves the right to cancel their ticket. In such a case, the participant who still wants to participate in the event must register again at the price valid at the time of their new registration.",
+            "Registrations are reviewed manually. Submitting the registration form does not guarantee a place: the event organizer may accept a registration, put it on the waiting list (for example to keep the number of leaders and followers balanced) or decline it.",
         },
         {
           value:
-            "In case of cancellation by the participant, we shall offer a payment refund in the following tiers:",
+            "When a registration is accepted, the participant receives an email with payment instructions and their place is reserved. Payment is due within 7 days of acceptance; once the payment is received, the registration is confirmed. Should a participant fail to pay in due time, the event organizer reserves the right to cancel their registration. In such a case, a participant who still wants to take part in the event must register again at the price valid at the time of their new registration. If a payment arrives after the deadline and the registration is not cancelled, the price valid on the day of payment applies.",
+        },
+        {
+          value:
+            "In case of cancellation by the participant, we offer a refund in the following tiers:",
           list: [
-            "For cancellation requests received up to and including 15 October 2026, the received payment will be refunded fully.",
-            "For cancellation requests received between 15 October 2026 up to and 1 November 2026, the received payment will be refunded partially - 50% of received payment.",
-            "For cancellation requests received on 1 November 2026 or later, the received payment will not be refunded.",
+            "For cancellation requests received 6 weeks or more before the start of the event, the received payment will be refunded in full.",
+            "For cancellation requests received less than 6 weeks but at least 4 weeks before the start of the event, 50% of the received payment will be refunded.",
+            "For cancellation requests received less than 4 weeks before the start of the event, the received payment will not be refunded.",
           ],
         },
         {
           value:
-            "If a participant cancels their participation at only a part of the program, they are not entitled to a refund or similar voucher. Downgrading a pass is not possible.",
+            "If a participant cancels their participation in only a part of the program, they are not entitled to a refund or voucher.",
         },
         {
           value:
-            "All cancellation requests must be communicated in written form via email and confirmed by the organizer. All costs incured by refund process are carried by the participant and are deducted from the refunded amount.",
+            "All cancellation requests must be sent in writing by email and confirmed by the event organizer. All costs incurred by the refund process are borne by the participant and are deducted from the refunded amount.",
         },
         {
           value:
-            "Participants who have have purchased a ticket but cannot attend the event, may transfer their ticket to another person. Leaders may only transfer their ticket to another leader. Followers may transfer their ticket to a leader or a follower. All ticket transfers must be communicated in written form via email, and confirmed to both parties by the organizer. Free and discounted passes are not transferable.",
+            "Participants who have purchased a ticket but cannot attend the event may transfer their ticket to another person. Leaders may only transfer their ticket to another leader. Followers may transfer their ticket to a leader or a follower. All ticket transfers must be communicated in writing by email and confirmed to both parties by the event organizer. Free and discounted passes are not transferable; tickets of group members are (see Group discount).",
         },
         {
           value:
-            "The event organizer reserves the right to cancel the event due to low registrations or force majeure (e.g. fire, storms, epidemic state, and other natural disasters). In such cases, ticket holders will either be refunded their ticket price in full or given a voucher - option to transfer their ticket to future event. Other claims against the event organizer are not possible.",
+            "The event organizer reserves the right to cancel the event due to low registrations or force majeure (e.g. fire, storms, epidemics and other natural disasters). In such cases, ticket holders will either be refunded their ticket price in full or given a voucher to transfer their ticket to a future event; the event organizer decides which, unless they offer participants the choice. Other claims against the event organizer are not possible.",
         },
         {
           value:
-            "Event program is non-binding. Should a teacher cancel for whatever reason, the event organizer reserves the right to find a replacement teacher or omit parts of the program. In case the program changes or parts of the program are not realized (e.g. a teacher is not participating because of illness or cancelled flights etc.), but the event still takes place, no refund will be offered. Event organizer may or may not find alternatives to the omitted program.",
+            "The event program is non-binding. Should a teacher cancel for whatever reason, the event organizer reserves the right to find a replacement teacher or omit parts of the program. If the program changes or parts of the program are not realized (e.g. a teacher cannot attend because of illness or a cancelled flight), but the event still takes place, no refund will be offered. The event organizer may or may not find alternatives to the omitted program.",
+        },
+      ],
+    },
+    groupDiscount: {
+      title: "Group discount",
+      infoText: [
+        {
+          value:
+            "Groups travelling from abroad may be entitled to a group discount under the following conditions:",
+          list: [
+            "a group consists of 10 or more dancers (including the group leader) and is role balanced,",
+            "the group leader acts as a promoter inside their community, giving their personal group code to the dancers from the same area,",
+            "the group leader keeps the event organizer informed of the group members by emailing them the list of group members,",
+            "every group member registers for the event themselves and enters a group code in the registration form; a member can only use one code and belongs to one group.",
+          ],
+        },
+        {
+          value:
+            "The discount is not applied at the time of registration: all participants pay the regular price. If at least 10 group members, including the group leader, check in at the event, the discount is refunded in cash on arrival: €10 to every group member and 50% of the pass price to the group leader.",
+        },
+        {
+          value:
+            "If a group member cancels, nothing changes for the other group members, except that the group only qualifies for the discount if at least 10 members check in.",
+        },
+        {
+          value:
+            "Tickets of group members can be transferred under the usual transfer rules. The discount is refunded only to group members: if a ticket is transferred to someone who is not a member of the group, that person does not get the discount.",
+        },
+        {
+          value:
+            "Discounts cannot be combined. If a participant is entitled to more than one discount, only the highest one applies.",
         },
       ],
     },
@@ -516,19 +564,19 @@ const en = {
       infoText: [
         {
           value:
-            "By registering, participants agree that during the event the event organizer may collect graphic material which includes participants' image, including but not limited to video recordings, photos, audio recordings etc. All graphic material obtained during the event may be publicly published, shared on social networks and/or used for promotional purposes for future events.",
+            "By registering, participants agree that during the event the event organizer, or another person on the event organizer's behalf, may collect graphic material that includes participants' image, including but not limited to video recordings, photos and audio recordings. All graphic material obtained during the event may be publicly published, shared on social networks and/or used for promotional purposes for future events.",
         },
         {
           value:
-            "Event participants are also allowed to take their own photos, audio recordings and video recordings during the event. They may share such materials freely as they see fit, and event organizer cannot be held accountable for their usage.",
+            "Participants may also take their own photos, audio recordings and video recordings during the event. They may share such materials freely as they see fit, and the event organizer cannot be held accountable for their use.",
         },
         {
           value:
-            "It is not allowed to take recordings (video or audio) of teachers or atendees during the workshops unless granted explicit permission by the event organizer.",
+            "Recording (video or audio) teachers or attendees during the workshops is not allowed without explicit permission from the event organizer.",
         },
         {
           value:
-            "Publishing recordings of workshop recaps or performances is not allowed without the explicit permission of the event organizer. For publishing other recordings, the organizer does not require any permission, but reserves the right to request the removal of recordings that, in their opinion, are inappropriate or harmful to the reputation of the event.",
+            "Publishing recordings of workshop recaps or performances is not allowed without the explicit permission of the event organizer. For publishing other recordings, the event organizer does not require any permission, but reserves the right to request the removal of recordings that, in their opinion, are inappropriate or harmful to the reputation of the event.",
         },
       ],
     },
@@ -537,11 +585,15 @@ const en = {
       infoText: [
         {
           value:
-            "By registering, participants agree that their personal information data is collected by event organizer and used for statistics, informational use or marketing of future events.",
+            "By registering, participants agree that the event organizer collects their personal data and uses it to process their registration, for event statistics and to send them information about the event. Participants who opt in to the newsletter in the registration form will also receive occasional information about future events; they can unsubscribe at any time.",
         },
         {
           value:
-            "Any data collected will be stored securely and available only to the organizing team. The event organizer wows not to share the collected data with any 3rd parties.",
+            "Any data collected is stored securely and available only to the organizing team. The event organizer will not sell or share the data with third parties, except with service providers that store or process it on the event organizer's behalf (e.g. for registration forms and email).",
+        },
+        {
+          value:
+            "Participants can request access to, correction or deletion of their personal data by emailing info{'@'}kinesisrei.si.",
         },
       ],
     },
@@ -554,7 +606,7 @@ const en = {
         },
         {
           value:
-            "Any items that are found during the event, should be brought to the event organizer, who will store them in a designated 'Lost & Found' area until the end of event. Any such items can be collected in person by the end of event. Should there still be any uncollected items after the event, the event organizer will store them for another 14 days. In that time owners can email the event organizer to have their items returned by post. In such case, the item owner will carry costs of packaging and delivery, as well as take responsibility for any damage, loss or theft that may happen during the delivery.",
+            "Any items found during the event should be brought to the event organizer, who will keep them in a designated 'Lost & Found' area, where owners can collect them in person until the end of the event. Uncollected items will be kept for another 14 days after the event. During that time, owners can email the event organizer to have their items returned by post. In that case, the owner covers the costs of packaging and delivery and takes responsibility for any damage, loss or theft that may happen during delivery.",
         },
       ],
     },
@@ -563,15 +615,15 @@ const en = {
       infoText: [
         {
           value:
-            "Participants have to wear the wristband at all times. It is mandatory to show the wristband upon request any time during the event.",
+            "Participants must wear the wristband at all times and show it on request at any time during the event.",
         },
         {
           value:
-            "Participants have to accept the decisions of the teachers and the event organizer during the event and especially during audition.",
+            "Participants must accept the decisions of the teachers and the event organizer during the event, especially during the audition.",
         },
         {
           value:
-            "If a participant fails to comply with any of the aformentioned terms, the organizer is entitled to withdraw the participant's pass and ask them to leave the event without refund of any fees.",
+            "If a participant fails to comply with any of the aforementioned terms, the event organizer is entitled to withdraw the participant's pass and ask them to leave the event without a refund of any fees.",
         },
       ],
     },
