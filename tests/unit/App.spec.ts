@@ -5,24 +5,22 @@ import { mountWithApp } from "./setup";
 
 describe("App", () => {
   it.each([
-    ["/si/schedule", "si"],
-    ["/en/schedule", "en"],
-    ["/schedule", "en"],
-  ])("on %s shows the page in %s", async (path, lang) => {
-    const { router, store, i18n } = await mountWithApp(App, "/en/");
+    ["/si/schedule", "si", "sl"],
+    ["/en/schedule", "en", "en"],
+    ["/schedule", "en", "en"],
+  ])("on %s shows the page in %s", async (path, locale, htmlLang) => {
+    const { router, i18n } = await mountWithApp(App, "/si/");
 
     await router.push(path);
     await flushPromises();
 
-    expect(store.state.lang).toBe(lang);
-    expect(i18n.global.locale).toBe(lang);
+    expect(i18n.global.locale).toBe(locale);
+    expect(document.documentElement.lang).toBe(htmlLang);
   });
 
-  it("sends visitors of the bare domain to /en", async () => {
-    window.history.replaceState(null, "", "/");
+  it("sends visitors of the bare domain to the English home page", async () => {
     const { router } = await mountWithApp(App, "/");
-    await flushPromises();
 
-    expect(router.currentRoute.value.path).toBe("/en");
+    expect(router.currentRoute.value.path).toBe("/en/");
   });
 });

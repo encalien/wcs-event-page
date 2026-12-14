@@ -44,10 +44,6 @@ export default {
           </div>
         </address>
 
-        <div v-if="i === 1" class="mb-4">
-          {{ $t(`location.venue[${i}].busText`) }}
-        </div>
-
         <hr class="my-4 opacity-25" />
 
         <h3 class="fw-bold mb-3 text-start">
@@ -56,6 +52,10 @@ export default {
 
         <p class="mb-0">
           {{ $t(`location.venue[${i}].parkingText`) }}
+        </p>
+
+        <p v-if="'accessText' in venue" class="mt-3 mb-0">
+          {{ $t(`location.venue[${i}].accessText`) }}
         </p>
       </div>
 

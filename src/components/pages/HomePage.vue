@@ -39,7 +39,7 @@ export default {
 
       <router-link
         v-if="eventConfig.registrationOpen"
-        :to="`/${$store.state.lang}/registration`"
+        :to="`/${$i18n.locale}/registration`"
         class="btn btn-primary px-4 py-2 fw-semibold w-50"
       >
         {{ $t("registration.pageTitle") }}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { createRouter, createMemoryHistory } from "vue-router";
-import { routes } from "@/router";
+import { createMemoryHistory, type RouteLocationNormalized } from "vue-router";
+import { createAppRouter } from "@/router";
 import HomePage from "@/components/pages/HomePage.vue";
 import StaffPage from "@/components/pages/StaffPage.vue";
 import SchedulePage from "@/components/pages/SchedulePage.vue";
@@ -10,12 +10,11 @@ import RegistrationPage from "@/components/pages/RegistrationPage.vue";
 import TermsAndConditionsPage from "@/components/pages/TermsAndConditionsPage.vue";
 import NotFoundPage from "@/components/pages/NotFoundPage.vue";
 
-const router = createRouter({ history: createMemoryHistory(), routes });
+const router = createAppRouter(createMemoryHistory());
 const pageAt = (path: string) =>
   router.resolve(path).matched[0]?.components?.default;
 
 const pages = {
-  "/": HomePage,
   "/staff": StaffPage,
   "/schedule": SchedulePage,
   "/pricing": PricingPage,
@@ -34,9 +33,13 @@ describe("routes", () => {
     }
   }
 
-  it("/en and /si without a trailing slash show the home page", () => {
-    expect(pageAt("/en")).toBe(HomePage);
-    expect(pageAt("/si")).toBe(HomePage);
+  it.each(["/en", "/en/", "/si", "/si/"])("%s shows the home page", (url) => {
+    expect(pageAt(url)).toBe(HomePage);
+  });
+
+  it("/ redirects to the English home page", async () => {
+    await router.push("/");
+    expect(router.currentRoute.value.path).toBe("/en/");
   });
 
   it.each(["/does-not-exist", "/en/does-not-exist", "/de/schedule"])(
@@ -45,4 +48,17 @@ describe("routes", () => {
       expect(pageAt(url)).toBe(NotFoundPage);
     }
   );
+
+  it("starts a new page at the top, and back/forward returns to where you were", () => {
+    const scroll = router.options.scrollBehavior!;
+    const [to, from] = ["/en/pricing", "/en/"].map(
+      (path) => router.resolve(path) as unknown as RouteLocationNormalized
+    );
+
+    expect(scroll(to, from, null)).toEqual({ top: 0 });
+    expect(scroll(to, from, { left: 0, top: 500 })).toEqual({
+      left: 0,
+      top: 500,
+    });
+  });
 });

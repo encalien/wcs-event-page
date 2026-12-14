@@ -49,9 +49,15 @@ export default {
     },
 
     navPath(path: string) {
-      const base = `/${this.$store.state.lang}`;
+      return `/${this.$i18n.locale}/${path}`;
+    },
 
-      return path ? `${base}/${path}` : `${base}/`;
+    /** "/en" and "/en/" are the same page */
+    isCurrent(path: string) {
+      return (
+        this.$route.path.replace(/\/$/, "") ===
+        this.navPath(path).replace(/\/$/, "")
+      );
     },
 
     localizationPath(locale: string) {
@@ -103,11 +109,9 @@ export default {
               <router-link
                 :to="navPath(item.path)"
                 class="nav-link menu-link fw-bold px-3 py-2 h-100 d-flex align-items-center justify-content-md-center"
-                :class="[
-                  $route.path === navPath(item.path)
-                    ? 'bg-light text-primary'
-                    : 'text-light',
-                ]"
+                :class="
+                  isCurrent(item.path) ? 'bg-light text-primary' : 'text-light'
+                "
                 @click="closeMobileMenu"
               >
                 {{ $t(item.labelKey) }}
